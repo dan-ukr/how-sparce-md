@@ -1,14 +1,4 @@
-"""Stage-1 corpus enrichment: MusicBrainz, Wikidata, Deezer, iTunes, ListenBrainz.
-
-Usage: python enrich.py [--sample N]
-Reads capstone_corpus_stage1_tracks.csv, writes enrichment/enriched_<date>.xlsx.
-Every HTTP response is cached in enrichment/cache.sqlite: the cache is the dated
-snapshot, and a re-run resumes from it.
-
-Matching rule (summary, sec. 3 item 8): an artist ID is accepted only with track
-evidence: the MB recording search matches both title and artist name, or the
-Deezer ISRC resolves to an MB recording. Everything else goes to Match_review.
-"""
+"""Stage-1 corpus enrichment: MusicBrainz, Wikidata, Deezer, iTunes, ListenBrainz."""
 import argparse, datetime as dt, json, re, sqlite3, sys, time, unicodedata
 from collections import Counter
 from difflib import SequenceMatcher
@@ -66,7 +56,7 @@ class Http:
                 self.db.commit()
                 return r.json() if r.status_code == 200 else None
             break
-        FAILS.append(f"{url} {params or body}")  # not cached: a re-run retries it
+        FAILS.append(f"{url} {params or body}")
         return None
 
 
@@ -103,7 +93,6 @@ def mb_track(h, names, title):
         cred = lambda n, ac: max(sim(n, ac.get("name", "")), sim(n, ac["artist"]["name"]))
         if ts < TITLE_OK or not any(cred(n, ac) >= NAME_OK for n in names for ac in acs):
             continue
-        # the artist ID comes only from the credit matching the primary artist, never a co-credit
         ps, pa = max(((cred(names[0], ac), ac["artist"]) for ac in acs), key=lambda p: p[0])
         if best is None or ts + ps > best[0]:
             best = (ts + ps, rec, pa if ps >= NAME_OK else None)
@@ -128,7 +117,7 @@ def mb_isrc(h, isrc, names):
              mb_first_release=rec.get("first-release-date"), match_method="isrc" if s >= NAME_OK else "isrc_name_differs")
     if s >= NAME_OK:
         d.update(mb_artist=ac["artist"]["id"], mb_artist_name=ac["artist"]["name"])
-    else:  # e.g. Latin name in the corpus, Arabic in MB: a candidate for manual review, not an ID
+    else:
         d["mb_isrc_candidate"] = " / ".join(f"{x['artist']['name']} {x['artist']['id']}" for x in acs)
     return d
 
@@ -141,14 +130,13 @@ def dz_track(h, names, title):
                 d = h.get(f"https://api.deezer.com/track/{t['id']}") or {}
                 out = dict(dz_track=t["id"], dz_isrc=d.get("isrc"), dz_preview="Y" if t.get("preview") else "N",
                            dz_rank=t.get("rank"))
-                if sim(names[0], t["artist"]["name"]) >= NAME_OK:  # primary artist, not a co-credit
+                if sim(names[0], t["artist"]["name"]) >= NAME_OK:
                     out.update(dz_artist=t["artist"]["id"], dz_artist_name=t["artist"]["name"])
                 return out
 
 
 def dz_artist_by_overlap(h, mbid, names, titles):
-    """Deezer artist for an MB-confirmed artist none of whose corpus tracks matched on Deezer:
-    accept a same-name Deezer artist whose top tracks share >=2 titles with the MB recordings."""
+    """Deezer artist for an MB-confirmed artist none of whose corpus tracks matched on Deezer:"""
     recs = (h.get("https://musicbrainz.org/ws/2/recording",
                   {"artist": mbid, "limit": 100, "fmt": "json"}) or {}).get("recordings", [])
     known = set(titles) | {r["title"] for r in recs}
@@ -241,12 +229,11 @@ def main():
     started = dt.datetime.now(dt.timezone.utc)
 
     tracks = pd.read_csv(HERE / "capstone_corpus_stage1_tracks.csv")
-    tracks["track_row"] = tracks.index + 2  # row number on the Tracks / Fill_in_manual sheets
+    tracks["track_row"] = tracks.index + 2
     if args.sample:
         tracks = tracks.groupby("case").head(args.sample)
     tracks["akey"] = tracks[PA].map(norm)
 
-    # 1. tracks: MB title match, Deezer, ISRC fallback, iTunes fallback
     rows = []
     for n, (primary, credit, title) in enumerate(tracks[[PA, "artist_credit", "track"]].itertuples(index=False, name=None), 1):
         names = [primary, credit]
@@ -265,7 +252,6 @@ def main():
         if c in tracks:
             tracks[c] = tracks[c].astype("Int64")
 
-    # 2. artists: aggregate track evidence, candidates for the unmatched
     arts = []
     for (case, akey), g in tracks.groupby(["case", "akey"], sort=False):
         mbids = Counter(g["mb_artist"].dropna()) if "mb_artist" in g else Counter()
@@ -292,7 +278,6 @@ def main():
     arts = pd.DataFrame(arts)
     log("artists", len(arts), arts.status.value_counts().to_dict())
 
-    # 3. MB artist detail, Wikidata, Deezer artist, ListenBrainz
     mb_ids = sorted(arts.mb_artist.dropna().unique())
     detail = {m: mb_artist(h, m) for m in mb_ids}
     log("mb artist detail done")
@@ -331,7 +316,6 @@ def main():
     if "mb_recording" in tracks:
         tracks["lb_rec_listens"] = tracks.mb_recording.map(lambda m: lb_rec.get(m, (None, None))[0])
 
-    # 4. review sheet: everything without title evidence, or with conflicting IDs
     reasons = pd.DataFrame({"no MB track evidence": ~arts.status.isin(["confirmed_title", "confirmed_isrc"]),
                             "MB id conflict": arts.mb_conflict, "Deezer id conflict": arts.dz_conflict,
                             "no Deezer artist": arts.dz_artist.isna()})
@@ -343,7 +327,6 @@ def main():
                                  "mb_country", "mb_candidates", "dz_artist", "dz_name", "dz_fans", "sample_titles"]
                      if c in review]]
 
-    # 5. Fill_in_manual template, filled from the above
     fill = pd.read_excel(HERE / "capstone_corpus_stage1_interim.xlsx", sheet_name="Fill_in_manual")
     if args.sample:
         fill = fill[fill.track_row.isin(tracks.track_row)]

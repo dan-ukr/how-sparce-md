@@ -1,0 +1,25 @@
+# Audio-embedding environment (separate venv, Python 3.10.11, CPU). laion_clap pins numpy<2, so keep it apart.
+# pip install --index-url https://download.pytorch.org/whl/cpu torch==2.14.1 torchaudio==2.11.1 torchvision==0.29.2
+# pip install -r requirements-embed.txt
+# pip install --no-deps laion_clap==1.1.7
+numpy==1.26.4
+transformers==4.47.1
+huggingface_hub==0.36.2
+tokenizers==0.21.4
+safetensors==0.8.0
+librosa==0.11.0
+soundfile==0.14.0
+soxr==1.1.0
+nnaudio==0.3.4
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+torchlibrosa==0.1.0
+ftfy==6.3.1
+braceexpand==0.1.7
+webdataset==1.0.2
+h5py==3.16.0
+regex==2026.9.29
+tqdm==4.70.1
+progressbar==2.5
+wget==3.2

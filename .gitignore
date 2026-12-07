@@ -1,2 +1,6 @@
 enrichment/cache.sqlite
 __pycache__/
+itunes_previews/
+data/muzeeglot/
+*.log
+results/*/run.log

@@ -1,0 +1,20 @@
+{
+  "finished": "2026-11-22T22:21:42",
+  "device": "cpu",
+  "seed": 0,
+  "win_sec": 30.0,
+  "n_win": 5,
+  "sample_rates": {
+    "mert": 24000,
+    "clap": 48000,
+    "effnet": 16000
+  },
+  "mert": "m-a-p/MERT-v1-95M",
+  "clap_ckpt": "music_audioset_epoch_15_esc_90.14.pt",
+  "effnet": false,
+  "python": "3.10.11",
+  "torch": "2.14.1+cpu",
+  "transformers": "4.47.1",
+  "numpy": "1.26.4",
+  "window_rule": "starts=linspace(0, max(dur-30,0), 5); dur<=30s -> one window"
+}

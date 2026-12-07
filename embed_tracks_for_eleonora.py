@@ -1,26 +1,8 @@
-"""
-For every track it takes up to 5 windows of 30 s (start, 25%, middle, 75%, end)
+"""For every track it takes up to 5 windows of 30 s (start, 25%, middle, 75%, end)
 and computes, per window:
   - MERT-v1 (m-a-p/MERT-v1-95M): time-mean of ALL hidden layers   -> [L, D]
   - LAION-CLAP (music checkpoint): audio embedding                -> [512]
-  - Essentia Discogs-EffNet (optional): embedding [1280] + 400 Discogs genre activations
-
-Only the function `load_audio` depends on where the audio comes from.
-Deezer: replace the body of `load_audio` with the internal loader.
-Locally: the default finds the file in --audio-dir (<track_id>.* or <isrc>.*) or via the `path` column.
-
-Output (in --out):
-  tracks/<track_id>.npz   one file per track (its existence is the checkpoint)
-  coverage.csv            track_id, found, duration, n_windows, status
-  errors.csv              track_id, error
-  run_meta.json           versions, parameters, timestamps
-
-IF MODELS ARE NOT PRESENT IN THE ENV, PLEASE DO THE FOLLOWING IN A SEPARATE TERMINAL/PY:
-pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-pip install transformers librosa soundfile soxr numpy nnAudio
-pip install laion-clap
-pip install essentia-tensorflow
-"""
+  - Essentia Discogs-EffNet (optional): embedding [1280] + 400 Discogs genre activations"""
 import argparse, csv, json, os, sys, time, traceback, platform
 import numpy as np
 
@@ -29,7 +11,6 @@ N_WIN = 5
 SR = {"mert": 24000, "clap": 48000, "effnet": 16000}
 
 
-# 1. AUDIO LOADING: NEEDS TO BE MODIFIED BY DEEZER
 AUDIO_EXT = (".mp3", ".wav", ".flac", ".m4a", ".ogg", ".opus", ".aac", ".aif", ".aiff")
 AUDIO_INDEX = {} 
 
@@ -44,8 +25,7 @@ def index_audio_dir(d):
 
 
 def resolve_path(row):
-    """1) `path` column of the CSV (absolute, or relative to --audio-dir);
-       2) file in --audio-dir named <track_id>.* or <isrc>.*"""
+    """1) `path` column of the CSV (absolute, or relative to --audio-dir);"""
     p = row.get("path")
     if p:
         if os.path.exists(p):
@@ -60,10 +40,7 @@ def resolve_path(row):
 
 
 def load_audio(row):
-    """Return (waveform: float32 1-D mono numpy array, sample_rate: int).
-    row is a dict with the columns of the input CSV (track_id, isrc, ...).
-    Return None if the track is not available.
-    Deezer: replace this body with the internal loader."""
+    """Return (waveform: float32 1-D mono numpy array, sample_rate: int)."""
     path = resolve_path(row)
     if path is None:
         return None
@@ -72,7 +49,6 @@ def load_audio(row):
     return y.astype(np.float32), int(sr)
 
 
-# 2. WINDOWS
 def window_starts(duration, win=WIN_SEC, n=N_WIN):
     if duration <= win:
         return np.array([0.0])
@@ -94,7 +70,6 @@ def resample(x, sr_in, sr_out):
     return y[:n]
 
 
-# 3. MODELS
 class Models:
     def __init__(self, args, device):
         import torch
@@ -102,19 +77,16 @@ class Models:
         self.device = device
         self.use_effnet = bool(args.effnet_dir)
 
-        # MERT
         from transformers import AutoModel, Wav2Vec2FeatureExtractor
         self.mert = AutoModel.from_pretrained(args.mert, trust_remote_code=True).to(device).eval()
         self.mert_fe = Wav2Vec2FeatureExtractor.from_pretrained(args.mert, trust_remote_code=True)
         assert self.mert_fe.sampling_rate == SR["mert"], "MERT sampling rate changed"
 
-        # CLAP
         import laion_clap
-        self.clap = laion_clap.CLAP_module(enable_fusion=False, amodel="HTSAT-base", device=device)
+        self.clap = laion_clap.CLAP_Module(enable_fusion=False, amodel="HTSAT-base", device=device)
         self.clap.load_ckpt(args.clap_ckpt)
         self.clap.eval()
 
-        # Essentia Discogs-EffNet
         if self.use_effnet:
             from essentia.standard import TensorflowPredictEffnetDiscogs, TensorflowPredict2D
             d = args.effnet_dir
@@ -130,21 +102,20 @@ class Models:
         inp = {k: v.to(self.device) for k, v in inp.items()}
         with torch.no_grad():
             out = self.mert(**inp, output_hidden_states=True)
-        hs = torch.stack(out.hidden_states, dim=0).squeeze(1)   # [L, T, D]
-        return hs.mean(dim=1).float().cpu().numpy()              # [L, D]
+        hs = torch.stack(out.hidden_states, dim=0).squeeze(1)
+        return hs.mean(dim=1).float().cpu().numpy()
 
     def clap_embed(self, x48):
         with self.torch.no_grad():
             e = self.clap.get_audio_embedding_from_data(x=x48[None, :].astype(np.float32), use_tensor=False)
-        return np.asarray(e)[0]                                  # [512]
+        return np.asarray(e)[0]
 
     def effnet_embed(self, x16):
-        emb = self.eff_emb(x16.astype(np.float32))               # [patches, 1280]
-        gen = self.eff_genre(emb)                                # [patches, 400]
+        emb = self.eff_emb(x16.astype(np.float32))
+        gen = self.eff_genre(emb)
         return emb.mean(axis=0), gen.mean(axis=0)
 
 
-# 4. MAIN
 def process_track(row, models):
     got = load_audio(row)
     if got is None:
@@ -168,12 +139,12 @@ def process_track(row, models):
         source=str(row.get("source", "")),
         duration=np.float32(duration), starts=starts.astype(np.float32),
         rel_pos=(starts / duration).astype(np.float32), rms=np.array(rms, dtype=np.float32),
-        mert=np.stack(mert).astype(np.float16),                     # [W, L, D]
-        clap=np.stack(clap).astype(np.float16),                     # [W, 512]
+        mert=np.stack(mert).astype(np.float16),
+        clap=np.stack(clap).astype(np.float16),
     )
     if models.use_effnet:
-        rec["effnet_emb"] = np.stack(emb).astype(np.float16)        # [W, 1280]
-        rec["effnet_genre"] = np.stack(gen).astype(np.float16)      # [W, 400]
+        rec["effnet_emb"] = np.stack(emb).astype(np.float16)
+        rec["effnet_genre"] = np.stack(gen).astype(np.float16)
     return rec, "ok"
 
 
@@ -226,7 +197,7 @@ def main():
         tid = str(row["track_id"])
         outp = os.path.join(args.out, "tracks", f"{tid}.npz")
         if os.path.exists(outp):
-            continue    #checkpoint
+            continue
         try:
             rec, status = process_track(row, models)
             if rec is None:

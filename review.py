@@ -1,15 +1,4 @@
-"""Gold-A review: an artist is in the corpus if >=2 independent sources connect them to the scene.
-
-Independent = different institution / publisher. Keys below collapse sources that report the same
-fact (e.g. Cxema line-ups, Cxema NTS shows and press about Cxema events are one key: "Cxema").
-Excluded as gold evidence: MB tags and Wikidata genre statements (plan: gold is independent of
-labels), Reddit (weak), tag-seeded sources, the artist's own pages/albums, playlists or events
-not tied to the scene.
-
-Inputs: enrichment/enriched_<date>.xlsx, capstone_corpus_stage1_interim.xlsx,
-enrichment/goldA_manual_evidence.csv (web press found by hand; optional).
-Output: enrichment/goldA_evidence.csv
-"""
+"""Gold-A review: an artist is in the corpus if >=2 independent sources connect them to the scene."""
 import re, sys
 from pathlib import Path
 
@@ -18,24 +7,23 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
 from enrich import Http, MIN_INTERVAL, OUT, norm, log  # noqa: E402
 
-MIN_INTERVAL["api.discogs.com"] = 2.6  # 25 req/min without a token
+MIN_INTERVAL["api.discogs.com"] = 2.6
 for w in ("en", "es", "ar", "uk", "ru", "pt", "fr", "de"):
     MIN_INTERVAL[f"{w}.wikipedia.org"] = 0.2
 ENR = sorted(OUT.glob("enriched_20*.xlsx"))[-1]
 INTERIM = Path(__file__).parent / "capstone_corpus_stage1_interim.xlsx"
 MANUAL = OUT / "goldA_manual_evidence.csv"
 
-# stage-1 source_id -> independence key (None = not gold evidence)
 SOURCE_KEY = {
     "S01": "comp:Together for Ukraine", "S02": "comp:From Ukraine, For Ukraine", "S03": "label:Standard Deviation",
     "S04": "label:Standard Deviation", "S13": "label:Standard Deviation", "S05": "label:Pure Tool",
     "S07": "label:Mystictrax", "S11": "label:NECHTO", "S14": "comp:BITE Shedding Skin",
     **{s: "Cxema" for s in ["S06", "S20", "S21", "S22", "S23", "S24", "S25", "S26", "S27", "S28"]},
-    "A01": None, "A02": None,  # Scorpion Kings' own albums
+    "A01": None, "A02": None,
     "A03": "press:Gray Area", "A04": "press:Music In Africa", "A05": "press:Music In Africa",
     "A06": "press:Music In Africa", "A09": "press:Music In Africa", "A07": "press:OkayAfrica",
-    "A08": None,  # Serato DJ playlist not named for the genre
-    "N01": "dj:Serato 'neoperreo vol 1'", "N02": None, "N03": None, "N06": None,  # artist's own pages
+    "A08": None,
+    "N01": "dj:Serato 'neoperreo vol 1'", "N02": None, "N03": None, "N06": None,
     "N04": "press:Billboard", "N05": "press:Bandcamp Daily", "N07": "Wikipedia", "N08": "press:Hypebot/Chartmetric",
     "N09": "press:Hypebot/Chartmetric", "N10": "press:Grammy.com", "N11": None, "N12": "editorial:SoundCloud Stories",
     "N13": "Neoperreo collective", "N14": "Neoperreo collective", "N15": None, "N16": "press:Remezcla",
@@ -48,7 +36,6 @@ SOURCE_KEY = {
 }
 TAG_SEEDED = {"N15", "U06"}
 
-# (case prefix, substring of event name, key); events not listed are not gold evidence
 LINEUP_KEY = [
     ("Kyiv", "Boiler Room Kyiv 2019", "event:Boiler Room Kyiv 2019"), ("Kyiv", "Cxema", "Cxema"),
     ("Kyiv", "CXEMA", "Cxema"), ("Kyiv", "Calvert", "press:Calvert Journal"), ("Kyiv", "Strichka", "Strichka festival"),
@@ -61,7 +48,6 @@ LINEUP_KEY = [
     ("Asian", "Rohan Rakhit", "event:Brick Lane Jazz Festival"), ("Asian", "New wave collectives", "press:Global Indian"),
 ]
 
-# scene labels fixed from the stage-1 sources and the Vocab sheet (not from tags)
 SCENE_LABELS = {
     "Kyiv": [(r"standard deviation", "label:Standard Deviation"), (r"pure tool", "label:Pure Tool"),
              (r"mystictrax", "label:Mystictrax"), (r"nechto", "label:NECHTO")],
@@ -81,15 +67,13 @@ WIKI_KW = {
 }
 
 
-# one act under several stage-1 spellings, or a remix credited to the original artist instead of
-# the scene remixer: (case prefix, stage-1 primary artist) -> canonical artist
 ALIASES = {
     ("Mahraganat", "El Madfaageya"): "El Madfaagya", ("Mahraganat", "Madf3gya"): "El Madfaagya",
     ("Mahraganat", "Oka W Ortega W Shehta"): "Oka W Ortega",
     ("Asian", "Craig David (Rishi Rich remix)"): "Rishi Rich", ("Asian", "Trilok Gurtu (T.J. Rehmi remix)"): "TJ Rehmi",
     ("Asian", "Wayward Soul (Juttla mix)"): "Juttla", ("Asian", "Banco de Gaia (Juttla mix)"): "Juttla",
     ("Asian", "Bhangra Knights vs Husan"): "Bhangra Knights", ("Asian", "Mahatma T"): "Talvin Singh", ("Asian", "T.J. Rehmi"): "TJ Rehmi", ("Mahraganat", "Figo"): "DJ Figo",
-    ("Mahraganat", "الدخلاوية"): "El Dakhlaweya", ("Mahraganat", "Team Amr Haha"): "Amr Haha",  # aliases
+    ("Mahraganat", "الدخلاوية"): "El Dakhlaweya", ("Mahraganat", "Team Amr Haha"): "Amr Haha",
 }
 
 WIKI_SEARCH_LANGS = {"Kyiv": ["en", "uk", "ru"], "Amapiano": ["en"], "Neoperreo": ["en", "es"],
@@ -132,7 +116,6 @@ def main():
     manual = pd.read_csv(MANUAL) if MANUAL.exists() else pd.DataFrame(columns=["case", "artist", "key", "url"])
     src_url = pd.read_excel(INTERIM, sheet_name="Sources").set_index("source_id").url
 
-    # Discogs artist IDs and Wikipedia sitelinks come via MB url-rels / Wikidata
     def discogs_id(mbid):
         a = h.get(f"https://musicbrainz.org/ws/2/artist/{mbid}",
                   {"fmt": "json", "inc": "aliases+tags+genres+url-rels+artist-rels+label-rels+event-rels"}) or {}
@@ -152,7 +135,7 @@ def main():
     rows = []
     for n, a in enumerate(A.itertuples(index=False), 1):
         p = cprefix(a.case)
-        ev = []  # (key, detail)
+        ev = []
         ct = T[T.case == a.case]
         own = ct[ct[ "primary_artist (heuristic)"].map(norm) == norm(a.artist)]
         seed_ids = set(own.source_id)
@@ -183,7 +166,7 @@ def main():
                 text = " ".join(pg.get("extract", "") for pg in (res or {}).get("query", {}).get("pages", {}).values())
                 if re.search(kw, text, re.I) and (kw2 is None or re.search(kw2, text, re.I)):
                     ev.append(("Wikipedia", f"{lang}.wikipedia: {title}"))
-        if "Wikipedia" not in {k for k, _ in ev}:  # any Wikipedia page naming both the artist and the scene
+        if "Wikipedia" not in {k for k, _ in ev}:
             kw, kw2 = WIKI_KW[p]
             names = [a.artist] + ([a.mb_name] if isinstance(a.mb_name, str) and a.mb_name != a.artist else [])
             for lang in WIKI_SEARCH_LANGS[p]:

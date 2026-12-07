@@ -1,0 +1,1123 @@
+artist_id,case,has_vector,chance,p@5,p@10,method,model,source
+AMA-001,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-002,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-003,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-004,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-005,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-006,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-007,Amapiano (control),True,0.4098360655737705,0.8,0.7,tag,binary,E2_inventory
+AMA-008,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-009,Amapiano (control),True,0.4098360655737705,0.4,0.2,tag,binary,E2_inventory
+AMA-010,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-011,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-012,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-013,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-014,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-015,Amapiano (control),True,0.4098360655737705,0.8,0.8,tag,binary,E2_inventory
+AMA-016,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-017,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-018,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-019,Amapiano (control),True,0.4098360655737705,0.4,0.4,tag,binary,E2_inventory
+AMA-020,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-021,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-022,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-023,Amapiano (control),True,0.4098360655737705,0.0,0.0,tag,binary,E2_inventory
+AMA-024,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-025,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-026,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-027,Amapiano (control),True,0.4098360655737705,0.6,0.6,tag,binary,E2_inventory
+AMA-028,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-029,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-030,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-031,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-032,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-033,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-034,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-035,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-036,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-037,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-038,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-039,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-040,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-041,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-042,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-043,Amapiano (control),True,0.4098360655737705,0.6,0.7,tag,binary,E2_inventory
+AMA-044,Amapiano (control),True,0.4098360655737705,0.4,0.4,tag,binary,E2_inventory
+AMA-045,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-046,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-047,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-048,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-049,Amapiano (control),True,0.4098360655737705,0.8,0.5,tag,binary,E2_inventory
+AMA-050,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-051,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-052,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-053,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-054,Amapiano (control),True,0.4098360655737705,0.8,0.8,tag,binary,E2_inventory
+AMA-055,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-056,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-057,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-058,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-059,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-060,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-061,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-062,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-063,Amapiano (control),True,0.4098360655737705,0.6,0.6,tag,binary,E2_inventory
+AMA-064,Amapiano (control),False,0.4180327868852459,0.0,0.0,tag,binary,E2_inventory
+AMA-065,Amapiano (control),True,0.4098360655737705,0.2,0.1,tag,binary,E2_inventory
+AMA-066,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-067,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+AMA-068,Amapiano (control),True,0.4098360655737705,1.0,1.0,tag,binary,E2_inventory
+ASI-001,Asian Underground,True,0.1721311475409836,0.4,0.3,tag,binary,E2_inventory
+ASI-002,Asian Underground,True,0.1721311475409836,1.0,0.8,tag,binary,E2_inventory
+ASI-003,Asian Underground,True,0.1721311475409836,0.6,0.3,tag,binary,E2_inventory
+ASI-004,Asian Underground,True,0.1721311475409836,1.0,0.7,tag,binary,E2_inventory
+ASI-005,Asian Underground,True,0.1721311475409836,0.2,0.3,tag,binary,E2_inventory
+ASI-006,Asian Underground,True,0.1721311475409836,0.2,0.1,tag,binary,E2_inventory
+ASI-007,Asian Underground,True,0.1721311475409836,0.0,0.0,tag,binary,E2_inventory
+ASI-008,Asian Underground,True,0.1721311475409836,0.4,0.4,tag,binary,E2_inventory
+ASI-009,Asian Underground,True,0.1721311475409836,0.2,0.3,tag,binary,E2_inventory
+ASI-010,Asian Underground,True,0.1721311475409836,0.0,0.0,tag,binary,E2_inventory
+ASI-011,Asian Underground,True,0.1721311475409836,0.0,0.0,tag,binary,E2_inventory
+ASI-012,Asian Underground,False,0.18032786885245902,0.0,0.0,tag,binary,E2_inventory
+ASI-013,Asian Underground,True,0.1721311475409836,0.6,0.4,tag,binary,E2_inventory
+ASI-014,Asian Underground,False,0.18032786885245902,0.0,0.0,tag,binary,E2_inventory
+ASI-015,Asian Underground,True,0.1721311475409836,0.6,0.4,tag,binary,E2_inventory
+ASI-016,Asian Underground,True,0.1721311475409836,0.0,0.0,tag,binary,E2_inventory
+ASI-017,Asian Underground,False,0.18032786885245902,0.0,0.0,tag,binary,E2_inventory
+ASI-018,Asian Underground,False,0.18032786885245902,0.0,0.0,tag,binary,E2_inventory
+ASI-019,Asian Underground,True,0.1721311475409836,0.2,0.3,tag,binary,E2_inventory
+ASI-020,Asian Underground,False,0.18032786885245902,0.0,0.0,tag,binary,E2_inventory
+ASI-021,Asian Underground,True,0.1721311475409836,0.6,0.5,tag,binary,E2_inventory
+ASI-022,Asian Underground,False,0.18032786885245902,0.0,0.0,tag,binary,E2_inventory
+ASI-023,Asian Underground,True,0.1721311475409836,0.8,0.7,tag,binary,E2_inventory
+ASI-024,Asian Underground,False,0.18032786885245902,0.0,0.0,tag,binary,E2_inventory
+ASI-025,Asian Underground,True,0.1721311475409836,1.0,0.6,tag,binary,E2_inventory
+ASI-026,Asian Underground,True,0.1721311475409836,0.2,0.3,tag,binary,E2_inventory
+ASI-027,Asian Underground,True,0.1721311475409836,0.2,0.2,tag,binary,E2_inventory
+ASI-028,Asian Underground,True,0.1721311475409836,0.8,0.6,tag,binary,E2_inventory
+ASI-029,Asian Underground,True,0.1721311475409836,0.0,0.1,tag,binary,E2_inventory
+ASI-030,Asian Underground,False,0.18032786885245902,0.0,0.0,tag,binary,E2_inventory
+KYI-001,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-002,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-003,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.0,0.1,tag,binary,E2_inventory
+KYI-004,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-005,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-006,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.4,0.3,tag,binary,E2_inventory
+KYI-007,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-008,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-009,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.6,0.5,tag,binary,E2_inventory
+KYI-010,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-011,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.0,0.0,tag,binary,E2_inventory
+KYI-012,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-013,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-014,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.8,0.6,tag,binary,E2_inventory
+KYI-015,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.6,0.3,tag,binary,E2_inventory
+KYI-016,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.4,0.3,tag,binary,E2_inventory
+KYI-017,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-018,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-019,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-020,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-021,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.4,0.3,tag,binary,E2_inventory
+KYI-022,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,1.0,0.7,tag,binary,E2_inventory
+KYI-023,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.4,0.3,tag,binary,E2_inventory
+KYI-024,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-025,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-026,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-027,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-028,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,1.0,0.7,tag,binary,E2_inventory
+KYI-029,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-030,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.4,0.3,tag,binary,E2_inventory
+KYI-031,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+KYI-032,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.2,0.1,tag,binary,E2_inventory
+KYI-033,Kyiv techno/rave (Ukrainian artists only),True,0.10655737704918032,0.6,0.6,tag,binary,E2_inventory
+KYI-034,Kyiv techno/rave (Ukrainian artists only),False,0.11475409836065574,0.0,0.0,tag,binary,E2_inventory
+MAH-001,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-002,Mahraganat,True,0.05737704918032787,0.4,0.2,tag,binary,E2_inventory
+MAH-003,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-004,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-005,Mahraganat,True,0.05737704918032787,0.2,0.1,tag,binary,E2_inventory
+MAH-006,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-007,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-008,Mahraganat,True,0.05737704918032787,0.2,0.1,tag,binary,E2_inventory
+MAH-009,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-010,Mahraganat,True,0.05737704918032787,0.2,0.3,tag,binary,E2_inventory
+MAH-011,Mahraganat,True,0.05737704918032787,0.2,0.3,tag,binary,E2_inventory
+MAH-012,Mahraganat,True,0.05737704918032787,0.0,0.1,tag,binary,E2_inventory
+MAH-013,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-014,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-015,Mahraganat,True,0.05737704918032787,0.2,0.3,tag,binary,E2_inventory
+MAH-016,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-017,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-018,Mahraganat,False,0.06557377049180328,0.0,0.0,tag,binary,E2_inventory
+MAH-019,Mahraganat,True,0.05737704918032787,0.4,0.3,tag,binary,E2_inventory
+NEO-001,Neoperreo,True,0.22131147540983606,1.0,0.8,tag,binary,E2_inventory
+NEO-002,Neoperreo,True,0.22131147540983606,1.0,0.9,tag,binary,E2_inventory
+NEO-003,Neoperreo,True,0.22131147540983606,1.0,1.0,tag,binary,E2_inventory
+NEO-004,Neoperreo,True,0.22131147540983606,1.0,0.9,tag,binary,E2_inventory
+NEO-005,Neoperreo,True,0.22131147540983606,1.0,0.9,tag,binary,E2_inventory
+NEO-006,Neoperreo,True,0.22131147540983606,1.0,1.0,tag,binary,E2_inventory
+NEO-007,Neoperreo,True,0.22131147540983606,1.0,0.9,tag,binary,E2_inventory
+NEO-008,Neoperreo,True,0.22131147540983606,0.8,0.9,tag,binary,E2_inventory
+NEO-009,Neoperreo,True,0.22131147540983606,0.8,0.9,tag,binary,E2_inventory
+NEO-010,Neoperreo,True,0.22131147540983606,1.0,0.8,tag,binary,E2_inventory
+NEO-011,Neoperreo,True,0.22131147540983606,1.0,0.9,tag,binary,E2_inventory
+NEO-012,Neoperreo,False,0.22950819672131148,0.0,0.0,tag,binary,E2_inventory
+NEO-013,Neoperreo,False,0.22950819672131148,0.0,0.0,tag,binary,E2_inventory
+NEO-014,Neoperreo,True,0.22131147540983606,0.4,0.3,tag,binary,E2_inventory
+NEO-015,Neoperreo,False,0.22950819672131148,0.0,0.0,tag,binary,E2_inventory
+NEO-016,Neoperreo,True,0.22131147540983606,1.0,1.0,tag,binary,E2_inventory
+NEO-017,Neoperreo,True,0.22131147540983606,1.0,1.0,tag,binary,E2_inventory
+NEO-018,Neoperreo,True,0.22131147540983606,1.0,1.0,tag,binary,E2_inventory
+NEO-019,Neoperreo,True,0.22131147540983606,1.0,0.9,tag,binary,E2_inventory
+NEO-020,Neoperreo,True,0.22131147540983606,0.8,0.9,tag,binary,E2_inventory
+NEO-021,Neoperreo,True,0.22131147540983606,0.8,0.7,tag,binary,E2_inventory
+NEO-022,Neoperreo,False,0.22950819672131148,0.0,0.0,tag,binary,E2_inventory
+NEO-023,Neoperreo,True,0.22131147540983606,0.8,0.9,tag,binary,E2_inventory
+NEO-024,Neoperreo,True,0.22131147540983606,1.0,1.0,tag,binary,E2_inventory
+NEO-025,Neoperreo,False,0.22950819672131148,0.0,0.0,tag,binary,E2_inventory
+NEO-026,Neoperreo,True,0.22131147540983606,1.0,0.6,tag,binary,E2_inventory
+NEO-027,Neoperreo,True,0.22131147540983606,1.0,0.6,tag,binary,E2_inventory
+NEO-028,Neoperreo,True,0.22131147540983606,0.8,0.9,tag,binary,E2_inventory
+NEO-029,Neoperreo,True,0.22131147540983606,0.8,0.9,tag,binary,E2_inventory
+NEO-030,Neoperreo,True,0.22131147540983606,0.4,0.4,tag,binary,E2_inventory
+NEO-031,Neoperreo,True,0.22131147540983606,1.0,0.9,tag,binary,E2_inventory
+NEO-032,Neoperreo,True,0.22131147540983606,0.4,0.7,tag,binary,E2_inventory
+NEO-033,Neoperreo,False,0.22950819672131148,0.0,0.0,tag,binary,E2_inventory
+NEO-034,Neoperreo,True,0.22131147540983606,1.0,1.0,tag,binary,E2_inventory
+NEO-035,Neoperreo,False,0.22950819672131148,0.0,0.0,tag,binary,E2_inventory
+NEO-036,Neoperreo,False,0.22950819672131148,0.0,0.0,tag,binary,E2_inventory
+KYI-002,Kyiv techno/rave (Ukrainian artists only),False,0.19736842105263158,0.0,0.0,audio,MERT,itunes_preview
+KYI-003,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.2,0.2,audio,MERT,itunes_preview
+KYI-006,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,MERT,itunes_preview
+KYI-008,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.6,0.6,audio,MERT,itunes_preview
+KYI-010,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.9,audio,MERT,itunes_preview
+KYI-013,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.8,audio,MERT,itunes_preview
+KYI-015,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.9,audio,MERT,itunes_preview
+KYI-019,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.6,0.4,audio,MERT,itunes_preview
+KYI-024,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.7,audio,MERT,itunes_preview
+KYI-001,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.4,0.5,audio,MERT,itunes_preview
+KYI-005,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.6,0.7,audio,MERT,itunes_preview
+KYI-012,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.2,0.1,audio,MERT,itunes_preview
+KYI-016,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.2,0.2,audio,MERT,itunes_preview
+KYI-017,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.6,0.5,audio,MERT,itunes_preview
+KYI-021,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.2,0.2,audio,MERT,itunes_preview
+KYI-020,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.8,audio,MERT,itunes_preview
+KYI-022,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.9,audio,MERT,itunes_preview
+KYI-031,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.4,0.3,audio,MERT,itunes_preview
+KYI-033,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.6,audio,MERT,itunes_preview
+KYI-028,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,MERT,itunes_preview
+KYI-014,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.2,0.1,audio,MERT,itunes_preview
+KYI-009,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,MERT,itunes_preview
+KYI-011,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.4,0.3,audio,MERT,itunes_preview
+KYI-027,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.6,audio,MERT,itunes_preview
+KYI-034,Kyiv techno/rave (Ukrainian artists only),False,0.19736842105263158,0.0,0.0,audio,MERT,itunes_preview
+KYI-030,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.8,audio,MERT,itunes_preview
+KYI-026,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.6,0.5,audio,MERT,itunes_preview
+KYI-025,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.4,0.3,audio,MERT,itunes_preview
+KYI-018,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.8,audio,MERT,itunes_preview
+KYI-007,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.0,0.1,audio,MERT,itunes_preview
+KYI-032,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.6,audio,MERT,itunes_preview
+KYI-023,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.4,0.3,audio,MERT,itunes_preview
+KYI-004,Kyiv techno/rave (Ukrainian artists only),False,0.19736842105263158,0.0,0.0,audio,MERT,itunes_preview
+KYI-029,Kyiv techno/rave (Ukrainian artists only),False,0.19736842105263158,0.0,0.0,audio,MERT,itunes_preview
+AMA-015,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-024,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-013,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-030,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-049,Amapiano (control),True,0.42105263157894735,0.4,0.3,audio,MERT,itunes_preview
+AMA-054,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-037,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-052,Amapiano (control),False,0.4276315789473684,0.0,0.0,audio,MERT,itunes_preview
+AMA-020,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-006,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-019,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-067,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-008,Amapiano (control),True,0.42105263157894735,0.8,0.5,audio,MERT,itunes_preview
+AMA-033,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-016,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-018,Amapiano (control),True,0.42105263157894735,0.8,0.7,audio,MERT,itunes_preview
+AMA-065,Amapiano (control),True,0.42105263157894735,1.0,0.9,audio,MERT,itunes_preview
+AMA-064,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-031,Amapiano (control),True,0.42105263157894735,0.8,0.7,audio,MERT,itunes_preview
+AMA-063,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-040,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-045,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-003,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-001,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-002,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-005,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-012,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-056,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-041,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-057,Amapiano (control),True,0.42105263157894735,0.8,0.7,audio,MERT,itunes_preview
+AMA-011,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-046,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-053,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-036,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-035,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-061,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-017,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-007,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-022,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-055,Amapiano (control),True,0.42105263157894735,0.8,0.9,audio,MERT,itunes_preview
+AMA-025,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-048,Amapiano (control),True,0.42105263157894735,0.2,0.3,audio,MERT,itunes_preview
+AMA-026,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-034,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-032,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-023,Amapiano (control),True,0.42105263157894735,0.6,0.7,audio,MERT,itunes_preview
+AMA-038,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-044,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-050,Amapiano (control),False,0.4276315789473684,0.0,0.0,audio,MERT,itunes_preview
+AMA-028,Amapiano (control),True,0.42105263157894735,0.0,0.0,audio,MERT,itunes_preview
+AMA-058,Amapiano (control),True,0.42105263157894735,1.0,0.9,audio,MERT,itunes_preview
+AMA-021,Amapiano (control),False,0.4276315789473684,0.0,0.0,audio,MERT,itunes_preview
+AMA-014,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-029,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-068,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-004,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-059,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-043,Amapiano (control),True,0.42105263157894735,0.8,0.8,audio,MERT,itunes_preview
+AMA-062,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-047,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-051,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-066,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-027,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-039,Amapiano (control),True,0.42105263157894735,1.0,0.9,audio,MERT,itunes_preview
+AMA-010,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-009,Amapiano (control),True,0.42105263157894735,0.8,0.7,audio,MERT,itunes_preview
+AMA-042,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+AMA-060,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,MERT,itunes_preview
+NEO-003,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,MERT,itunes_preview
+NEO-023,Neoperreo,True,0.16447368421052633,1.0,0.8,audio,MERT,itunes_preview
+NEO-011,Neoperreo,True,0.16447368421052633,0.8,0.8,audio,MERT,itunes_preview
+NEO-034,Neoperreo,True,0.16447368421052633,1.0,0.8,audio,MERT,itunes_preview
+NEO-005,Neoperreo,True,0.16447368421052633,1.0,0.8,audio,MERT,itunes_preview
+NEO-026,Neoperreo,True,0.16447368421052633,0.8,0.7,audio,MERT,itunes_preview
+NEO-004,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+NEO-020,Neoperreo,True,0.16447368421052633,0.8,0.8,audio,MERT,itunes_preview
+NEO-006,Neoperreo,True,0.16447368421052633,0.8,0.8,audio,MERT,itunes_preview
+NEO-029,Neoperreo,True,0.16447368421052633,1.0,0.8,audio,MERT,itunes_preview
+NEO-021,Neoperreo,True,0.16447368421052633,0.6,0.6,audio,MERT,itunes_preview
+NEO-031,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,MERT,itunes_preview
+NEO-017,Neoperreo,True,0.16447368421052633,0.8,0.8,audio,MERT,itunes_preview
+NEO-024,Neoperreo,True,0.16447368421052633,0.8,0.7,audio,MERT,itunes_preview
+NEO-032,Neoperreo,True,0.16447368421052633,0.2,0.4,audio,MERT,itunes_preview
+NEO-027,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+NEO-016,Neoperreo,True,0.16447368421052633,0.8,0.9,audio,MERT,itunes_preview
+NEO-010,Neoperreo,True,0.16447368421052633,0.8,0.6,audio,MERT,itunes_preview
+NEO-012,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+NEO-018,Neoperreo,True,0.16447368421052633,0.8,0.8,audio,MERT,itunes_preview
+NEO-002,Neoperreo,True,0.16447368421052633,0.2,0.5,audio,MERT,itunes_preview
+NEO-001,Neoperreo,True,0.16447368421052633,0.4,0.2,audio,MERT,itunes_preview
+NEO-028,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,MERT,itunes_preview
+NEO-014,Neoperreo,True,0.16447368421052633,0.2,0.3,audio,MERT,itunes_preview
+NEO-033,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+NEO-035,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+NEO-009,Neoperreo,True,0.16447368421052633,0.4,0.3,audio,MERT,itunes_preview
+NEO-013,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+NEO-008,Neoperreo,True,0.16447368421052633,0.4,0.4,audio,MERT,itunes_preview
+NEO-019,Neoperreo,True,0.16447368421052633,0.8,0.8,audio,MERT,itunes_preview
+NEO-036,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+NEO-015,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+NEO-030,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+NEO-022,Neoperreo,True,0.16447368421052633,0.4,0.3,audio,MERT,itunes_preview
+NEO-007,Neoperreo,True,0.16447368421052633,0.6,0.5,audio,MERT,itunes_preview
+NEO-025,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,MERT,itunes_preview
+MAH-014,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,MERT,itunes_preview
+MAH-007,Mahraganat,True,0.07236842105263158,1.0,0.6,audio,MERT,itunes_preview
+MAH-013,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,MERT,itunes_preview
+MAH-009,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,MERT,itunes_preview
+MAH-004,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,MERT,itunes_preview
+MAH-018,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,MERT,itunes_preview
+MAH-017,Mahraganat,True,0.07236842105263158,0.0,0.0,audio,MERT,itunes_preview
+MAH-002,Mahraganat,True,0.07236842105263158,0.6,0.3,audio,MERT,itunes_preview
+MAH-006,Mahraganat,True,0.07236842105263158,1.0,0.6,audio,MERT,itunes_preview
+MAH-003,Mahraganat,True,0.07236842105263158,0.0,0.1,audio,MERT,itunes_preview
+MAH-019,Mahraganat,True,0.07236842105263158,0.6,0.4,audio,MERT,itunes_preview
+MAH-008,Mahraganat,True,0.07236842105263158,0.6,0.6,audio,MERT,itunes_preview
+MAH-016,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,MERT,itunes_preview
+MAH-015,Mahraganat,True,0.07236842105263158,1.0,0.6,audio,MERT,itunes_preview
+MAH-011,Mahraganat,True,0.07236842105263158,0.8,0.6,audio,MERT,itunes_preview
+MAH-010,Mahraganat,True,0.07236842105263158,1.0,0.6,audio,MERT,itunes_preview
+MAH-001,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,MERT,itunes_preview
+MAH-012,Mahraganat,True,0.07236842105263158,0.6,0.4,audio,MERT,itunes_preview
+MAH-005,Mahraganat,True,0.07236842105263158,0.0,0.2,audio,MERT,itunes_preview
+ASI-028,Asian Underground,True,0.125,0.6,0.5,audio,MERT,itunes_preview
+ASI-026,Asian Underground,True,0.125,0.8,0.5,audio,MERT,itunes_preview
+ASI-014,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+ASI-002,Asian Underground,True,0.125,0.4,0.3,audio,MERT,itunes_preview
+ASI-003,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+ASI-012,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+ASI-022,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+ASI-018,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+ASI-021,Asian Underground,True,0.125,0.4,0.3,audio,MERT,itunes_preview
+ASI-006,Asian Underground,True,0.125,0.6,0.4,audio,MERT,itunes_preview
+ASI-004,Asian Underground,True,0.125,0.8,0.5,audio,MERT,itunes_preview
+ASI-009,Asian Underground,True,0.125,0.6,0.4,audio,MERT,itunes_preview
+ASI-016,Asian Underground,True,0.125,0.6,0.4,audio,MERT,itunes_preview
+ASI-013,Asian Underground,True,0.125,0.6,0.4,audio,MERT,itunes_preview
+ASI-030,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+ASI-029,Asian Underground,True,0.125,0.8,0.7,audio,MERT,itunes_preview
+ASI-020,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+ASI-024,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+ASI-027,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+ASI-023,Asian Underground,True,0.125,0.4,0.3,audio,MERT,itunes_preview
+ASI-005,Asian Underground,True,0.125,0.0,0.0,audio,MERT,itunes_preview
+ASI-015,Asian Underground,True,0.125,0.0,0.0,audio,MERT,itunes_preview
+ASI-019,Asian Underground,True,0.125,0.0,0.0,audio,MERT,itunes_preview
+ASI-011,Asian Underground,True,0.125,0.4,0.3,audio,MERT,itunes_preview
+ASI-025,Asian Underground,True,0.125,0.0,0.0,audio,MERT,itunes_preview
+ASI-010,Asian Underground,True,0.125,0.0,0.1,audio,MERT,itunes_preview
+ASI-007,Asian Underground,True,0.125,1.0,0.6,audio,MERT,itunes_preview
+ASI-001,Asian Underground,True,0.125,0.4,0.5,audio,MERT,itunes_preview
+ASI-017,Asian Underground,True,0.125,0.6,0.4,audio,MERT,itunes_preview
+ASI-008,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,MERT,itunes_preview
+KYI-002,Kyiv techno/rave (Ukrainian artists only),False,0.19736842105263158,0.0,0.0,audio,CLAP,itunes_preview
+KYI-003,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.9,audio,CLAP,itunes_preview
+KYI-006,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-008,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.8,audio,CLAP,itunes_preview
+KYI-010,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-013,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-015,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-019,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-024,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-001,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-005,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-012,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.6,0.7,audio,CLAP,itunes_preview
+KYI-016,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.4,0.5,audio,CLAP,itunes_preview
+KYI-017,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.8,audio,CLAP,itunes_preview
+KYI-021,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.8,audio,CLAP,itunes_preview
+KYI-020,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-022,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.9,audio,CLAP,itunes_preview
+KYI-031,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.9,audio,CLAP,itunes_preview
+KYI-033,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-028,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-014,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.6,0.5,audio,CLAP,itunes_preview
+KYI-009,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-011,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.5,audio,CLAP,itunes_preview
+KYI-027,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-034,Kyiv techno/rave (Ukrainian artists only),False,0.19736842105263158,0.0,0.0,audio,CLAP,itunes_preview
+KYI-030,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-026,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-025,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-018,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,1.0,audio,CLAP,itunes_preview
+KYI-007,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.7,audio,CLAP,itunes_preview
+KYI-032,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,0.8,0.9,audio,CLAP,itunes_preview
+KYI-023,Kyiv techno/rave (Ukrainian artists only),True,0.19078947368421054,1.0,0.9,audio,CLAP,itunes_preview
+KYI-004,Kyiv techno/rave (Ukrainian artists only),False,0.19736842105263158,0.0,0.0,audio,CLAP,itunes_preview
+KYI-029,Kyiv techno/rave (Ukrainian artists only),False,0.19736842105263158,0.0,0.0,audio,CLAP,itunes_preview
+AMA-015,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-024,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-013,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-030,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-049,Amapiano (control),True,0.42105263157894735,1.0,0.9,audio,CLAP,itunes_preview
+AMA-054,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-037,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-052,Amapiano (control),False,0.4276315789473684,0.0,0.0,audio,CLAP,itunes_preview
+AMA-020,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-006,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-019,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-067,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-008,Amapiano (control),True,0.42105263157894735,1.0,0.7,audio,CLAP,itunes_preview
+AMA-033,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-016,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-018,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-065,Amapiano (control),True,0.42105263157894735,1.0,0.9,audio,CLAP,itunes_preview
+AMA-064,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-031,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-063,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-040,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-045,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-003,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-001,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-002,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-005,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-012,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-056,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-041,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-057,Amapiano (control),True,0.42105263157894735,0.6,0.7,audio,CLAP,itunes_preview
+AMA-011,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-046,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-053,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-036,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-035,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-061,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-017,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-007,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-022,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-055,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-025,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-048,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-026,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-034,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-032,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-023,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-038,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-044,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-050,Amapiano (control),False,0.4276315789473684,0.0,0.0,audio,CLAP,itunes_preview
+AMA-028,Amapiano (control),True,0.42105263157894735,0.2,0.2,audio,CLAP,itunes_preview
+AMA-058,Amapiano (control),True,0.42105263157894735,0.8,0.8,audio,CLAP,itunes_preview
+AMA-021,Amapiano (control),False,0.4276315789473684,0.0,0.0,audio,CLAP,itunes_preview
+AMA-014,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-029,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-068,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-004,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-059,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-043,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-062,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-047,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-051,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-066,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-027,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-039,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-010,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-009,Amapiano (control),True,0.42105263157894735,0.0,0.4,audio,CLAP,itunes_preview
+AMA-042,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+AMA-060,Amapiano (control),True,0.42105263157894735,1.0,1.0,audio,CLAP,itunes_preview
+NEO-003,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-023,Neoperreo,True,0.16447368421052633,0.8,0.8,audio,CLAP,itunes_preview
+NEO-011,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-034,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-005,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-026,Neoperreo,True,0.16447368421052633,0.8,0.6,audio,CLAP,itunes_preview
+NEO-004,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+NEO-020,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-006,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,CLAP,itunes_preview
+NEO-029,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-021,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-031,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-017,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-024,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,CLAP,itunes_preview
+NEO-032,Neoperreo,True,0.16447368421052633,1.0,0.6,audio,CLAP,itunes_preview
+NEO-027,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+NEO-016,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-010,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,CLAP,itunes_preview
+NEO-012,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+NEO-018,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,CLAP,itunes_preview
+NEO-002,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-001,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,CLAP,itunes_preview
+NEO-028,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,CLAP,itunes_preview
+NEO-014,Neoperreo,True,0.16447368421052633,0.4,0.4,audio,CLAP,itunes_preview
+NEO-033,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+NEO-035,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+NEO-009,Neoperreo,True,0.16447368421052633,0.8,0.7,audio,CLAP,itunes_preview
+NEO-013,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+NEO-008,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-019,Neoperreo,True,0.16447368421052633,1.0,1.0,audio,CLAP,itunes_preview
+NEO-036,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+NEO-015,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+NEO-030,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+NEO-022,Neoperreo,True,0.16447368421052633,1.0,0.8,audio,CLAP,itunes_preview
+NEO-007,Neoperreo,True,0.16447368421052633,1.0,0.9,audio,CLAP,itunes_preview
+NEO-025,Neoperreo,False,0.17105263157894737,0.0,0.0,audio,CLAP,itunes_preview
+MAH-014,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,CLAP,itunes_preview
+MAH-007,Mahraganat,True,0.07236842105263158,0.8,0.6,audio,CLAP,itunes_preview
+MAH-013,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,CLAP,itunes_preview
+MAH-009,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,CLAP,itunes_preview
+MAH-004,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,CLAP,itunes_preview
+MAH-018,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,CLAP,itunes_preview
+MAH-017,Mahraganat,True,0.07236842105263158,0.0,0.0,audio,CLAP,itunes_preview
+MAH-002,Mahraganat,True,0.07236842105263158,0.4,0.4,audio,CLAP,itunes_preview
+MAH-006,Mahraganat,True,0.07236842105263158,1.0,0.6,audio,CLAP,itunes_preview
+MAH-003,Mahraganat,True,0.07236842105263158,0.0,0.0,audio,CLAP,itunes_preview
+MAH-019,Mahraganat,True,0.07236842105263158,0.4,0.4,audio,CLAP,itunes_preview
+MAH-008,Mahraganat,True,0.07236842105263158,1.0,0.5,audio,CLAP,itunes_preview
+MAH-016,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,CLAP,itunes_preview
+MAH-015,Mahraganat,True,0.07236842105263158,1.0,0.6,audio,CLAP,itunes_preview
+MAH-011,Mahraganat,True,0.07236842105263158,1.0,0.6,audio,CLAP,itunes_preview
+MAH-010,Mahraganat,True,0.07236842105263158,1.0,0.6,audio,CLAP,itunes_preview
+MAH-001,Mahraganat,False,0.07894736842105263,0.0,0.0,audio,CLAP,itunes_preview
+MAH-012,Mahraganat,True,0.07236842105263158,0.8,0.6,audio,CLAP,itunes_preview
+MAH-005,Mahraganat,True,0.07236842105263158,0.2,0.1,audio,CLAP,itunes_preview
+ASI-028,Asian Underground,True,0.125,1.0,0.6,audio,CLAP,itunes_preview
+ASI-026,Asian Underground,True,0.125,1.0,0.9,audio,CLAP,itunes_preview
+ASI-014,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+ASI-002,Asian Underground,True,0.125,0.4,0.2,audio,CLAP,itunes_preview
+ASI-003,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+ASI-012,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+ASI-022,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+ASI-018,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+ASI-021,Asian Underground,True,0.125,0.6,0.4,audio,CLAP,itunes_preview
+ASI-006,Asian Underground,True,0.125,1.0,1.0,audio,CLAP,itunes_preview
+ASI-004,Asian Underground,True,0.125,1.0,0.9,audio,CLAP,itunes_preview
+ASI-009,Asian Underground,True,0.125,1.0,0.8,audio,CLAP,itunes_preview
+ASI-016,Asian Underground,True,0.125,0.8,0.5,audio,CLAP,itunes_preview
+ASI-013,Asian Underground,True,0.125,1.0,1.0,audio,CLAP,itunes_preview
+ASI-030,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+ASI-029,Asian Underground,True,0.125,1.0,0.7,audio,CLAP,itunes_preview
+ASI-020,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+ASI-024,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+ASI-027,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+ASI-023,Asian Underground,True,0.125,0.2,0.2,audio,CLAP,itunes_preview
+ASI-005,Asian Underground,True,0.125,0.4,0.2,audio,CLAP,itunes_preview
+ASI-015,Asian Underground,True,0.125,0.2,0.1,audio,CLAP,itunes_preview
+ASI-019,Asian Underground,True,0.125,0.0,0.0,audio,CLAP,itunes_preview
+ASI-011,Asian Underground,True,0.125,0.8,0.4,audio,CLAP,itunes_preview
+ASI-025,Asian Underground,True,0.125,0.0,0.1,audio,CLAP,itunes_preview
+ASI-010,Asian Underground,True,0.125,0.0,0.1,audio,CLAP,itunes_preview
+ASI-007,Asian Underground,True,0.125,1.0,0.7,audio,CLAP,itunes_preview
+ASI-001,Asian Underground,True,0.125,1.0,0.9,audio,CLAP,itunes_preview
+ASI-017,Asian Underground,True,0.125,1.0,0.9,audio,CLAP,itunes_preview
+ASI-008,Asian Underground,False,0.13157894736842105,0.0,0.0,audio,CLAP,itunes_preview
+KYI-002,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,MERT,deezer_preview
+KYI-003,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.8,0.6,audio,MERT,deezer_preview
+KYI-006,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,MERT,deezer_preview
+KYI-008,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.6,0.7,audio,MERT,deezer_preview
+KYI-010,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,MERT,deezer_preview
+KYI-013,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,0.9,audio,MERT,deezer_preview
+KYI-015,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,MERT,deezer_preview
+KYI-019,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.4,0.5,audio,MERT,deezer_preview
+KYI-024,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,MERT,deezer_preview
+KYI-001,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.6,0.4,audio,MERT,deezer_preview
+KYI-005,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,MERT,deezer_preview
+KYI-012,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.2,0.1,audio,MERT,deezer_preview
+KYI-016,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.0,0.1,audio,MERT,deezer_preview
+KYI-017,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,MERT,deezer_preview
+KYI-021,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.4,0.4,audio,MERT,deezer_preview
+KYI-020,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,0.9,audio,MERT,deezer_preview
+KYI-022,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,MERT,deezer_preview
+KYI-031,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.4,0.2,audio,MERT,deezer_preview
+KYI-033,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,0.7,audio,MERT,deezer_preview
+KYI-028,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,MERT,deezer_preview
+KYI-014,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.2,0.1,audio,MERT,deezer_preview
+KYI-009,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,MERT,deezer_preview
+KYI-011,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.2,0.3,audio,MERT,deezer_preview
+KYI-027,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.8,0.5,audio,MERT,deezer_preview
+KYI-034,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,MERT,deezer_preview
+KYI-030,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,0.9,audio,MERT,deezer_preview
+KYI-026,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,MERT,deezer_preview
+KYI-025,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.6,0.4,audio,MERT,deezer_preview
+KYI-018,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,0.8,audio,MERT,deezer_preview
+KYI-007,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.0,0.2,audio,MERT,deezer_preview
+KYI-032,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.8,0.6,audio,MERT,deezer_preview
+KYI-023,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.8,0.6,audio,MERT,deezer_preview
+KYI-004,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,MERT,deezer_preview
+KYI-029,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,MERT,deezer_preview
+AMA-015,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-024,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-013,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-030,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-049,Amapiano (control),True,0.41025641025641024,0.0,0.0,audio,MERT,deezer_preview
+AMA-054,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-037,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-052,Amapiano (control),False,0.4166666666666667,0.0,0.0,audio,MERT,deezer_preview
+AMA-020,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-006,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-019,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-067,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-008,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-033,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-016,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-018,Amapiano (control),True,0.41025641025641024,0.8,0.8,audio,MERT,deezer_preview
+AMA-065,Amapiano (control),True,0.41025641025641024,0.8,0.9,audio,MERT,deezer_preview
+AMA-064,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-031,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-063,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-040,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-045,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-003,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-001,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-002,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-005,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-012,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-056,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-041,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-057,Amapiano (control),True,0.41025641025641024,0.4,0.3,audio,MERT,deezer_preview
+AMA-011,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-046,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-053,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-036,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-035,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-061,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-017,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-007,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-022,Amapiano (control),True,0.41025641025641024,0.8,0.9,audio,MERT,deezer_preview
+AMA-055,Amapiano (control),True,0.41025641025641024,0.8,0.9,audio,MERT,deezer_preview
+AMA-025,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-048,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-026,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-034,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-032,Amapiano (control),True,0.41025641025641024,1.0,0.9,audio,MERT,deezer_preview
+AMA-023,Amapiano (control),True,0.41025641025641024,0.0,0.1,audio,MERT,deezer_preview
+AMA-038,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-044,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-050,Amapiano (control),False,0.4166666666666667,0.0,0.0,audio,MERT,deezer_preview
+AMA-028,Amapiano (control),True,0.41025641025641024,0.0,0.0,audio,MERT,deezer_preview
+AMA-058,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-021,Amapiano (control),False,0.4166666666666667,0.0,0.0,audio,MERT,deezer_preview
+AMA-014,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-029,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-068,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-004,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-059,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-043,Amapiano (control),True,0.41025641025641024,1.0,0.8,audio,MERT,deezer_preview
+AMA-062,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-047,Amapiano (control),True,0.41025641025641024,1.0,0.9,audio,MERT,deezer_preview
+AMA-051,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-066,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-027,Amapiano (control),True,0.41025641025641024,1.0,0.9,audio,MERT,deezer_preview
+AMA-039,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-010,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-009,Amapiano (control),True,0.41025641025641024,0.0,0.0,audio,MERT,deezer_preview
+AMA-042,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+AMA-060,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,MERT,deezer_preview
+NEO-003,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,MERT,deezer_preview
+NEO-023,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,MERT,deezer_preview
+NEO-011,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,MERT,deezer_preview
+NEO-034,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,MERT,deezer_preview
+NEO-005,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,MERT,deezer_preview
+NEO-026,Neoperreo,True,0.19230769230769232,0.8,0.8,audio,MERT,deezer_preview
+NEO-004,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,MERT,deezer_preview
+NEO-020,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,MERT,deezer_preview
+NEO-006,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,MERT,deezer_preview
+NEO-029,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,MERT,deezer_preview
+NEO-021,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,MERT,deezer_preview
+NEO-031,Neoperreo,True,0.19230769230769232,0.8,0.8,audio,MERT,deezer_preview
+NEO-017,Neoperreo,True,0.19230769230769232,0.8,0.9,audio,MERT,deezer_preview
+NEO-024,Neoperreo,True,0.19230769230769232,0.6,0.7,audio,MERT,deezer_preview
+NEO-032,Neoperreo,True,0.19230769230769232,0.2,0.4,audio,MERT,deezer_preview
+NEO-027,Neoperreo,True,0.19230769230769232,0.8,0.9,audio,MERT,deezer_preview
+NEO-016,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,MERT,deezer_preview
+NEO-010,Neoperreo,True,0.19230769230769232,0.8,0.6,audio,MERT,deezer_preview
+NEO-012,Neoperreo,True,0.19230769230769232,0.4,0.5,audio,MERT,deezer_preview
+NEO-018,Neoperreo,True,0.19230769230769232,1.0,0.8,audio,MERT,deezer_preview
+NEO-002,Neoperreo,True,0.19230769230769232,0.8,0.8,audio,MERT,deezer_preview
+NEO-001,Neoperreo,True,0.19230769230769232,0.6,0.6,audio,MERT,deezer_preview
+NEO-028,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,MERT,deezer_preview
+NEO-014,Neoperreo,True,0.19230769230769232,0.2,0.2,audio,MERT,deezer_preview
+NEO-033,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,MERT,deezer_preview
+NEO-035,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,MERT,deezer_preview
+NEO-009,Neoperreo,True,0.19230769230769232,0.2,0.3,audio,MERT,deezer_preview
+NEO-013,Neoperreo,True,0.19230769230769232,0.8,0.9,audio,MERT,deezer_preview
+NEO-008,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,MERT,deezer_preview
+NEO-019,Neoperreo,True,0.19230769230769232,0.8,0.8,audio,MERT,deezer_preview
+NEO-036,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,MERT,deezer_preview
+NEO-015,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,MERT,deezer_preview
+NEO-030,Neoperreo,True,0.19230769230769232,0.8,0.6,audio,MERT,deezer_preview
+NEO-022,Neoperreo,True,0.19230769230769232,1.0,0.7,audio,MERT,deezer_preview
+NEO-007,Neoperreo,True,0.19230769230769232,0.6,0.7,audio,MERT,deezer_preview
+NEO-025,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,MERT,deezer_preview
+MAH-014,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,MERT,deezer_preview
+MAH-007,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,MERT,deezer_preview
+MAH-013,Mahraganat,True,0.07051282051282051,0.8,0.8,audio,MERT,deezer_preview
+MAH-009,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,MERT,deezer_preview
+MAH-004,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,MERT,deezer_preview
+MAH-018,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,MERT,deezer_preview
+MAH-017,Mahraganat,True,0.07051282051282051,0.0,0.0,audio,MERT,deezer_preview
+MAH-002,Mahraganat,True,0.07051282051282051,0.6,0.3,audio,MERT,deezer_preview
+MAH-006,Mahraganat,True,0.07051282051282051,1.0,0.6,audio,MERT,deezer_preview
+MAH-003,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,MERT,deezer_preview
+MAH-019,Mahraganat,True,0.07051282051282051,0.4,0.4,audio,MERT,deezer_preview
+MAH-008,Mahraganat,True,0.07051282051282051,0.8,0.6,audio,MERT,deezer_preview
+MAH-016,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,MERT,deezer_preview
+MAH-015,Mahraganat,True,0.07051282051282051,1.0,0.6,audio,MERT,deezer_preview
+MAH-011,Mahraganat,True,0.07051282051282051,0.8,0.6,audio,MERT,deezer_preview
+MAH-010,Mahraganat,True,0.07051282051282051,1.0,0.6,audio,MERT,deezer_preview
+MAH-001,Mahraganat,True,0.07051282051282051,0.4,0.5,audio,MERT,deezer_preview
+MAH-012,Mahraganat,True,0.07051282051282051,0.4,0.4,audio,MERT,deezer_preview
+MAH-005,Mahraganat,True,0.07051282051282051,0.4,0.2,audio,MERT,deezer_preview
+ASI-028,Asian Underground,True,0.1346153846153846,0.8,0.6,audio,MERT,deezer_preview
+ASI-026,Asian Underground,True,0.1346153846153846,1.0,0.6,audio,MERT,deezer_preview
+ASI-014,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,MERT,deezer_preview
+ASI-002,Asian Underground,True,0.1346153846153846,0.6,0.4,audio,MERT,deezer_preview
+ASI-003,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,MERT,deezer_preview
+ASI-012,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,MERT,deezer_preview
+ASI-022,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,MERT,deezer_preview
+ASI-018,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,MERT,deezer_preview
+ASI-021,Asian Underground,True,0.1346153846153846,0.4,0.4,audio,MERT,deezer_preview
+ASI-006,Asian Underground,True,0.1346153846153846,0.6,0.6,audio,MERT,deezer_preview
+ASI-004,Asian Underground,True,0.1346153846153846,0.8,0.7,audio,MERT,deezer_preview
+ASI-009,Asian Underground,True,0.1346153846153846,0.8,0.5,audio,MERT,deezer_preview
+ASI-016,Asian Underground,True,0.1346153846153846,0.8,0.4,audio,MERT,deezer_preview
+ASI-013,Asian Underground,True,0.1346153846153846,1.0,0.6,audio,MERT,deezer_preview
+ASI-030,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,MERT,deezer_preview
+ASI-029,Asian Underground,True,0.1346153846153846,0.8,0.7,audio,MERT,deezer_preview
+ASI-020,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,MERT,deezer_preview
+ASI-024,Asian Underground,True,0.1346153846153846,0.6,0.4,audio,MERT,deezer_preview
+ASI-027,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,MERT,deezer_preview
+ASI-023,Asian Underground,True,0.1346153846153846,0.2,0.4,audio,MERT,deezer_preview
+ASI-005,Asian Underground,True,0.1346153846153846,0.0,0.0,audio,MERT,deezer_preview
+ASI-015,Asian Underground,True,0.1346153846153846,0.0,0.0,audio,MERT,deezer_preview
+ASI-019,Asian Underground,True,0.1346153846153846,0.0,0.0,audio,MERT,deezer_preview
+ASI-011,Asian Underground,True,0.1346153846153846,0.0,0.2,audio,MERT,deezer_preview
+ASI-025,Asian Underground,True,0.1346153846153846,0.0,0.0,audio,MERT,deezer_preview
+ASI-010,Asian Underground,True,0.1346153846153846,0.6,0.5,audio,MERT,deezer_preview
+ASI-007,Asian Underground,True,0.1346153846153846,0.6,0.6,audio,MERT,deezer_preview
+ASI-001,Asian Underground,True,0.1346153846153846,1.0,0.8,audio,MERT,deezer_preview
+ASI-017,Asian Underground,True,0.1346153846153846,0.4,0.3,audio,MERT,deezer_preview
+ASI-008,Asian Underground,True,0.1346153846153846,0.0,0.0,audio,MERT,deezer_preview
+KYI-002,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,CLAP,deezer_preview
+KYI-003,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.6,0.7,audio,CLAP,deezer_preview
+KYI-006,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-008,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.8,0.6,audio,CLAP,deezer_preview
+KYI-010,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-013,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-015,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-019,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,0.9,audio,CLAP,deezer_preview
+KYI-024,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-001,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-005,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,CLAP,deezer_preview
+KYI-012,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.2,0.4,audio,CLAP,deezer_preview
+KYI-016,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.2,0.1,audio,CLAP,deezer_preview
+KYI-017,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,CLAP,deezer_preview
+KYI-021,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.4,0.4,audio,CLAP,deezer_preview
+KYI-020,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,0.8,audio,CLAP,deezer_preview
+KYI-022,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,0.8,audio,CLAP,deezer_preview
+KYI-031,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.6,0.6,audio,CLAP,deezer_preview
+KYI-033,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-028,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-014,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.4,0.2,audio,CLAP,deezer_preview
+KYI-009,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-011,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.4,0.4,audio,CLAP,deezer_preview
+KYI-027,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.6,0.4,audio,CLAP,deezer_preview
+KYI-034,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,CLAP,deezer_preview
+KYI-030,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-026,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,CLAP,deezer_preview
+KYI-025,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,0.9,audio,CLAP,deezer_preview
+KYI-018,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,1.0,1.0,audio,CLAP,deezer_preview
+KYI-007,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.0,0.1,audio,CLAP,deezer_preview
+KYI-032,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.6,0.6,audio,CLAP,deezer_preview
+KYI-023,Kyiv techno/rave (Ukrainian artists only),True,0.16666666666666666,0.4,0.5,audio,CLAP,deezer_preview
+KYI-004,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,CLAP,deezer_preview
+KYI-029,Kyiv techno/rave (Ukrainian artists only),False,0.17307692307692307,0.0,0.0,audio,CLAP,deezer_preview
+AMA-015,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-024,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-013,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-030,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-049,Amapiano (control),True,0.41025641025641024,0.8,0.9,audio,CLAP,deezer_preview
+AMA-054,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-037,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-052,Amapiano (control),False,0.4166666666666667,0.0,0.0,audio,CLAP,deezer_preview
+AMA-020,Amapiano (control),True,0.41025641025641024,1.0,0.9,audio,CLAP,deezer_preview
+AMA-006,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-019,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-067,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-008,Amapiano (control),True,0.41025641025641024,1.0,0.8,audio,CLAP,deezer_preview
+AMA-033,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-016,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-018,Amapiano (control),True,0.41025641025641024,1.0,0.9,audio,CLAP,deezer_preview
+AMA-065,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-064,Amapiano (control),True,0.41025641025641024,1.0,0.9,audio,CLAP,deezer_preview
+AMA-031,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-063,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-040,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-045,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-003,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-001,Amapiano (control),True,0.41025641025641024,0.8,0.8,audio,CLAP,deezer_preview
+AMA-002,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-005,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-012,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-056,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-041,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-057,Amapiano (control),True,0.41025641025641024,0.4,0.3,audio,CLAP,deezer_preview
+AMA-011,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-046,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-053,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-036,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-035,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-061,Amapiano (control),True,0.41025641025641024,1.0,0.8,audio,CLAP,deezer_preview
+AMA-017,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-007,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-022,Amapiano (control),True,0.41025641025641024,0.8,0.6,audio,CLAP,deezer_preview
+AMA-055,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-025,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-048,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-026,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-034,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-032,Amapiano (control),True,0.41025641025641024,0.4,0.4,audio,CLAP,deezer_preview
+AMA-023,Amapiano (control),True,0.41025641025641024,0.8,0.6,audio,CLAP,deezer_preview
+AMA-038,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-044,Amapiano (control),True,0.41025641025641024,1.0,0.9,audio,CLAP,deezer_preview
+AMA-050,Amapiano (control),False,0.4166666666666667,0.0,0.0,audio,CLAP,deezer_preview
+AMA-028,Amapiano (control),True,0.41025641025641024,0.0,0.2,audio,CLAP,deezer_preview
+AMA-058,Amapiano (control),True,0.41025641025641024,0.8,0.8,audio,CLAP,deezer_preview
+AMA-021,Amapiano (control),False,0.4166666666666667,0.0,0.0,audio,CLAP,deezer_preview
+AMA-014,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-029,Amapiano (control),True,0.41025641025641024,0.2,0.3,audio,CLAP,deezer_preview
+AMA-068,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-004,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-059,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-043,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-062,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-047,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-051,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-066,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-027,Amapiano (control),True,0.41025641025641024,0.4,0.2,audio,CLAP,deezer_preview
+AMA-039,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-010,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-009,Amapiano (control),True,0.41025641025641024,0.0,0.0,audio,CLAP,deezer_preview
+AMA-042,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+AMA-060,Amapiano (control),True,0.41025641025641024,1.0,1.0,audio,CLAP,deezer_preview
+NEO-003,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-023,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-011,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-034,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-005,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-026,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-004,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-020,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,CLAP,deezer_preview
+NEO-006,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-029,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-021,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-031,Neoperreo,True,0.19230769230769232,1.0,0.8,audio,CLAP,deezer_preview
+NEO-017,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-024,Neoperreo,True,0.19230769230769232,0.8,0.8,audio,CLAP,deezer_preview
+NEO-032,Neoperreo,True,0.19230769230769232,0.4,0.4,audio,CLAP,deezer_preview
+NEO-027,Neoperreo,True,0.19230769230769232,0.6,0.8,audio,CLAP,deezer_preview
+NEO-016,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-010,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-012,Neoperreo,True,0.19230769230769232,0.2,0.3,audio,CLAP,deezer_preview
+NEO-018,Neoperreo,True,0.19230769230769232,1.0,0.8,audio,CLAP,deezer_preview
+NEO-002,Neoperreo,True,0.19230769230769232,1.0,0.7,audio,CLAP,deezer_preview
+NEO-001,Neoperreo,True,0.19230769230769232,0.8,0.8,audio,CLAP,deezer_preview
+NEO-028,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-014,Neoperreo,True,0.19230769230769232,0.6,0.3,audio,CLAP,deezer_preview
+NEO-033,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,CLAP,deezer_preview
+NEO-035,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,CLAP,deezer_preview
+NEO-009,Neoperreo,True,0.19230769230769232,0.4,0.6,audio,CLAP,deezer_preview
+NEO-013,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,CLAP,deezer_preview
+NEO-008,Neoperreo,True,0.19230769230769232,1.0,1.0,audio,CLAP,deezer_preview
+NEO-019,Neoperreo,True,0.19230769230769232,0.8,0.9,audio,CLAP,deezer_preview
+NEO-036,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,CLAP,deezer_preview
+NEO-015,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,CLAP,deezer_preview
+NEO-030,Neoperreo,True,0.19230769230769232,0.4,0.5,audio,CLAP,deezer_preview
+NEO-022,Neoperreo,True,0.19230769230769232,0.8,0.7,audio,CLAP,deezer_preview
+NEO-007,Neoperreo,True,0.19230769230769232,1.0,0.9,audio,CLAP,deezer_preview
+NEO-025,Neoperreo,False,0.1987179487179487,0.0,0.0,audio,CLAP,deezer_preview
+MAH-014,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,CLAP,deezer_preview
+MAH-007,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,CLAP,deezer_preview
+MAH-013,Mahraganat,True,0.07051282051282051,1.0,0.6,audio,CLAP,deezer_preview
+MAH-009,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,CLAP,deezer_preview
+MAH-004,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,CLAP,deezer_preview
+MAH-018,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,CLAP,deezer_preview
+MAH-017,Mahraganat,True,0.07051282051282051,0.0,0.2,audio,CLAP,deezer_preview
+MAH-002,Mahraganat,True,0.07051282051282051,0.2,0.2,audio,CLAP,deezer_preview
+MAH-006,Mahraganat,True,0.07051282051282051,1.0,0.5,audio,CLAP,deezer_preview
+MAH-003,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,CLAP,deezer_preview
+MAH-019,Mahraganat,True,0.07051282051282051,0.0,0.2,audio,CLAP,deezer_preview
+MAH-008,Mahraganat,True,0.07051282051282051,0.8,0.6,audio,CLAP,deezer_preview
+MAH-016,Mahraganat,False,0.07692307692307693,0.0,0.0,audio,CLAP,deezer_preview
+MAH-015,Mahraganat,True,0.07051282051282051,1.0,0.5,audio,CLAP,deezer_preview
+MAH-011,Mahraganat,True,0.07051282051282051,1.0,0.5,audio,CLAP,deezer_preview
+MAH-010,Mahraganat,True,0.07051282051282051,1.0,0.5,audio,CLAP,deezer_preview
+MAH-001,Mahraganat,True,0.07051282051282051,0.6,0.4,audio,CLAP,deezer_preview
+MAH-012,Mahraganat,True,0.07051282051282051,0.4,0.3,audio,CLAP,deezer_preview
+MAH-005,Mahraganat,True,0.07051282051282051,0.2,0.1,audio,CLAP,deezer_preview
+ASI-028,Asian Underground,True,0.1346153846153846,0.8,0.6,audio,CLAP,deezer_preview
+ASI-026,Asian Underground,True,0.1346153846153846,1.0,0.5,audio,CLAP,deezer_preview
+ASI-014,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,CLAP,deezer_preview
+ASI-002,Asian Underground,True,0.1346153846153846,0.8,0.4,audio,CLAP,deezer_preview
+ASI-003,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,CLAP,deezer_preview
+ASI-012,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,CLAP,deezer_preview
+ASI-022,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,CLAP,deezer_preview
+ASI-018,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,CLAP,deezer_preview
+ASI-021,Asian Underground,True,0.1346153846153846,0.0,0.0,audio,CLAP,deezer_preview
+ASI-006,Asian Underground,True,0.1346153846153846,0.6,0.4,audio,CLAP,deezer_preview
+ASI-004,Asian Underground,True,0.1346153846153846,0.6,0.6,audio,CLAP,deezer_preview
+ASI-009,Asian Underground,True,0.1346153846153846,1.0,0.6,audio,CLAP,deezer_preview
+ASI-016,Asian Underground,True,0.1346153846153846,0.6,0.4,audio,CLAP,deezer_preview
+ASI-013,Asian Underground,True,0.1346153846153846,0.4,0.4,audio,CLAP,deezer_preview
+ASI-030,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,CLAP,deezer_preview
+ASI-029,Asian Underground,True,0.1346153846153846,0.6,0.4,audio,CLAP,deezer_preview
+ASI-020,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,CLAP,deezer_preview
+ASI-024,Asian Underground,True,0.1346153846153846,0.2,0.3,audio,CLAP,deezer_preview
+ASI-027,Asian Underground,False,0.14102564102564102,0.0,0.0,audio,CLAP,deezer_preview
+ASI-023,Asian Underground,True,0.1346153846153846,0.0,0.1,audio,CLAP,deezer_preview
+ASI-005,Asian Underground,True,0.1346153846153846,0.2,0.1,audio,CLAP,deezer_preview
+ASI-015,Asian Underground,True,0.1346153846153846,0.0,0.0,audio,CLAP,deezer_preview
+ASI-019,Asian Underground,True,0.1346153846153846,0.0,0.0,audio,CLAP,deezer_preview
+ASI-011,Asian Underground,True,0.1346153846153846,0.4,0.4,audio,CLAP,deezer_preview
+ASI-025,Asian Underground,True,0.1346153846153846,0.0,0.0,audio,CLAP,deezer_preview
+ASI-010,Asian Underground,True,0.1346153846153846,0.8,0.5,audio,CLAP,deezer_preview
+ASI-007,Asian Underground,True,0.1346153846153846,0.8,0.6,audio,CLAP,deezer_preview
+ASI-001,Asian Underground,True,0.1346153846153846,0.8,0.7,audio,CLAP,deezer_preview
+ASI-017,Asian Underground,True,0.1346153846153846,0.2,0.1,audio,CLAP,deezer_preview
+ASI-008,Asian Underground,True,0.1346153846153846,0.4,0.2,audio,CLAP,deezer_preview
+KYI-002,Kyiv techno/rave (Ukrainian artists only),False,0.18633540372670807,0.0,0.0,audio,MERT,pooled_preview
+KYI-003,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.4,0.2,audio,MERT,pooled_preview
+KYI-006,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,1.0,audio,MERT,pooled_preview
+KYI-008,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,0.7,audio,MERT,pooled_preview
+KYI-010,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,1.0,audio,MERT,pooled_preview
+KYI-013,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,0.9,audio,MERT,pooled_preview
+KYI-015,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,1.0,audio,MERT,pooled_preview
+KYI-019,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.6,0.7,audio,MERT,pooled_preview
+KYI-024,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,0.9,audio,MERT,pooled_preview
+KYI-001,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.4,0.4,audio,MERT,pooled_preview
+KYI-005,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.8,0.7,audio,MERT,pooled_preview
+KYI-012,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.2,0.1,audio,MERT,pooled_preview
+KYI-016,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.2,0.2,audio,MERT,pooled_preview
+KYI-017,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.8,0.5,audio,MERT,pooled_preview
+KYI-021,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.2,0.2,audio,MERT,pooled_preview
+KYI-020,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,0.8,audio,MERT,pooled_preview
+KYI-022,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,0.9,audio,MERT,pooled_preview
+KYI-031,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.4,0.2,audio,MERT,pooled_preview
+KYI-033,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,0.7,audio,MERT,pooled_preview
+KYI-028,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,1.0,audio,MERT,pooled_preview
+KYI-014,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.2,0.1,audio,MERT,pooled_preview
+KYI-009,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,1.0,audio,MERT,pooled_preview
+KYI-011,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.4,0.3,audio,MERT,pooled_preview
+KYI-027,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.8,0.6,audio,MERT,pooled_preview
+KYI-034,Kyiv techno/rave (Ukrainian artists only),False,0.18633540372670807,0.0,0.0,audio,MERT,pooled_preview
+KYI-030,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,0.9,audio,MERT,pooled_preview
+KYI-026,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.4,0.4,audio,MERT,pooled_preview
+KYI-025,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.4,0.3,audio,MERT,pooled_preview
+KYI-018,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,1.0,0.8,audio,MERT,pooled_preview
+KYI-007,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.0,0.1,audio,MERT,pooled_preview
+KYI-032,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.6,0.6,audio,MERT,pooled_preview
+KYI-023,Kyiv techno/rave (Ukrainian artists only),True,0.18012422360248448,0.6,0.6,audio,MERT,pooled_preview
+KYI-004,Kyiv techno/rave (Ukrainian artists only),False,0.18633540372670807,0.0,0.0,audio,MERT,pooled_preview
+KYI-029,Kyiv techno/rave (Ukrainian artists only),False,0.18633540372670807,0.0,0.0,audio,MERT,pooled_preview
+AMA-015,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-024,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-013,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-030,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-049,Amapiano (control),True,0.39751552795031053,0.0,0.1,audio,MERT,pooled_preview
+AMA-054,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-037,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-052,Amapiano (control),False,0.40372670807453415,0.0,0.0,audio,MERT,pooled_preview
+AMA-020,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-006,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-019,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-067,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-008,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-033,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-016,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-018,Amapiano (control),True,0.39751552795031053,0.8,0.7,audio,MERT,pooled_preview
+AMA-065,Amapiano (control),True,0.39751552795031053,0.8,0.9,audio,MERT,pooled_preview
+AMA-064,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-031,Amapiano (control),True,0.39751552795031053,1.0,0.8,audio,MERT,pooled_preview
+AMA-063,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-040,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-045,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-003,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-001,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-002,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-005,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-012,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-056,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-041,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-057,Amapiano (control),True,0.39751552795031053,0.8,0.6,audio,MERT,pooled_preview
+AMA-011,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-046,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-053,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-036,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-035,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-061,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-017,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-007,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-022,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-055,Amapiano (control),True,0.39751552795031053,0.8,0.9,audio,MERT,pooled_preview
+AMA-025,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-048,Amapiano (control),True,0.39751552795031053,1.0,0.8,audio,MERT,pooled_preview
+AMA-026,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-034,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-032,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-023,Amapiano (control),True,0.39751552795031053,0.4,0.4,audio,MERT,pooled_preview
+AMA-038,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-044,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-050,Amapiano (control),False,0.40372670807453415,0.0,0.0,audio,MERT,pooled_preview
+AMA-028,Amapiano (control),True,0.39751552795031053,0.0,0.0,audio,MERT,pooled_preview
+AMA-058,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-021,Amapiano (control),False,0.40372670807453415,0.0,0.0,audio,MERT,pooled_preview
+AMA-014,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-029,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-068,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-004,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-059,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-043,Amapiano (control),True,0.39751552795031053,1.0,0.8,audio,MERT,pooled_preview
+AMA-062,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-047,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-051,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-066,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-027,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-039,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-010,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-009,Amapiano (control),True,0.39751552795031053,0.0,0.0,audio,MERT,pooled_preview
+AMA-042,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+AMA-060,Amapiano (control),True,0.39751552795031053,1.0,1.0,audio,MERT,pooled_preview
+NEO-003,Neoperreo,True,0.18633540372670807,1.0,1.0,audio,MERT,pooled_preview
+NEO-023,Neoperreo,True,0.18633540372670807,1.0,0.8,audio,MERT,pooled_preview
+NEO-011,Neoperreo,True,0.18633540372670807,1.0,0.9,audio,MERT,pooled_preview
+NEO-034,Neoperreo,True,0.18633540372670807,1.0,0.9,audio,MERT,pooled_preview
+NEO-005,Neoperreo,True,0.18633540372670807,1.0,0.9,audio,MERT,pooled_preview
+NEO-026,Neoperreo,True,0.18633540372670807,1.0,0.8,audio,MERT,pooled_preview
+NEO-004,Neoperreo,True,0.18633540372670807,1.0,1.0,audio,MERT,pooled_preview
+NEO-020,Neoperreo,True,0.18633540372670807,1.0,0.9,audio,MERT,pooled_preview
+NEO-006,Neoperreo,True,0.18633540372670807,1.0,0.8,audio,MERT,pooled_preview
+NEO-029,Neoperreo,True,0.18633540372670807,1.0,1.0,audio,MERT,pooled_preview
+NEO-021,Neoperreo,True,0.18633540372670807,1.0,0.9,audio,MERT,pooled_preview
+NEO-031,Neoperreo,True,0.18633540372670807,1.0,0.9,audio,MERT,pooled_preview
+NEO-017,Neoperreo,True,0.18633540372670807,0.8,0.8,audio,MERT,pooled_preview
+NEO-024,Neoperreo,True,0.18633540372670807,0.8,0.7,audio,MERT,pooled_preview
+NEO-032,Neoperreo,True,0.18633540372670807,0.2,0.3,audio,MERT,pooled_preview
+NEO-027,Neoperreo,True,0.18633540372670807,0.8,0.8,audio,MERT,pooled_preview
+NEO-016,Neoperreo,True,0.18633540372670807,1.0,1.0,audio,MERT,pooled_preview
+NEO-010,Neoperreo,True,0.18633540372670807,0.6,0.6,audio,MERT,pooled_preview
+NEO-012,Neoperreo,True,0.18633540372670807,0.4,0.4,audio,MERT,pooled_preview
+NEO-018,Neoperreo,True,0.18633540372670807,1.0,0.8,audio,MERT,pooled_preview
+NEO-002,Neoperreo,True,0.18633540372670807,0.8,0.6,audio,MERT,pooled_preview
+NEO-001,Neoperreo,True,0.18633540372670807,0.4,0.4,audio,MERT,pooled_preview
+NEO-028,Neoperreo,True,0.18633540372670807,1.0,1.0,audio,MERT,pooled_preview
+NEO-014,Neoperreo,True,0.18633540372670807,0.2,0.2,audio,MERT,pooled_preview
+NEO-033,Neoperreo,False,0.19254658385093168,0.0,0.0,audio,MERT,pooled_preview
+NEO-035,Neoperreo,False,0.19254658385093168,0.0,0.0,audio,MERT,pooled_preview
+NEO-009,Neoperreo,True,0.18633540372670807,0.2,0.4,audio,MERT,pooled_preview
+NEO-013,Neoperreo,True,0.18633540372670807,0.8,0.9,audio,MERT,pooled_preview
+NEO-008,Neoperreo,True,0.18633540372670807,1.0,0.9,audio,MERT,pooled_preview
+NEO-019,Neoperreo,True,0.18633540372670807,0.8,0.7,audio,MERT,pooled_preview
+NEO-036,Neoperreo,False,0.19254658385093168,0.0,0.0,audio,MERT,pooled_preview
+NEO-015,Neoperreo,False,0.19254658385093168,0.0,0.0,audio,MERT,pooled_preview
+NEO-030,Neoperreo,True,0.18633540372670807,0.6,0.5,audio,MERT,pooled_preview
+NEO-022,Neoperreo,True,0.18633540372670807,0.6,0.6,audio,MERT,pooled_preview
+NEO-007,Neoperreo,True,0.18633540372670807,0.6,0.7,audio,MERT,pooled_preview
+NEO-025,Neoperreo,False,0.19254658385093168,0.0,0.0,audio,MERT,pooled_preview
+MAH-014,Mahraganat,False,0.08695652173913043,0.0,0.0,audio,MERT,pooled_preview
+MAH-007,Mahraganat,True,0.08074534161490683,1.0,0.7,audio,MERT,pooled_preview
+MAH-013,Mahraganat,True,0.08074534161490683,0.8,0.7,audio,MERT,pooled_preview
+MAH-009,Mahraganat,False,0.08695652173913043,0.0,0.0,audio,MERT,pooled_preview
+MAH-004,Mahraganat,False,0.08695652173913043,0.0,0.0,audio,MERT,pooled_preview
+MAH-018,Mahraganat,False,0.08695652173913043,0.0,0.0,audio,MERT,pooled_preview
+MAH-017,Mahraganat,True,0.08074534161490683,0.0,0.0,audio,MERT,pooled_preview
+MAH-002,Mahraganat,True,0.08074534161490683,0.6,0.3,audio,MERT,pooled_preview
+MAH-006,Mahraganat,True,0.08074534161490683,1.0,0.6,audio,MERT,pooled_preview
+MAH-003,Mahraganat,True,0.08074534161490683,0.0,0.0,audio,MERT,pooled_preview
+MAH-019,Mahraganat,True,0.08074534161490683,0.2,0.4,audio,MERT,pooled_preview
+MAH-008,Mahraganat,True,0.08074534161490683,0.8,0.6,audio,MERT,pooled_preview
+MAH-016,Mahraganat,False,0.08695652173913043,0.0,0.0,audio,MERT,pooled_preview
+MAH-015,Mahraganat,True,0.08074534161490683,1.0,0.6,audio,MERT,pooled_preview
+MAH-011,Mahraganat,True,0.08074534161490683,0.8,0.6,audio,MERT,pooled_preview
+MAH-010,Mahraganat,True,0.08074534161490683,1.0,0.6,audio,MERT,pooled_preview
+MAH-001,Mahraganat,True,0.08074534161490683,0.6,0.5,audio,MERT,pooled_preview
+MAH-012,Mahraganat,True,0.08074534161490683,0.4,0.4,audio,MERT,pooled_preview
+MAH-005,Mahraganat,True,0.08074534161490683,0.2,0.2,audio,MERT,pooled_preview
+ASI-028,Asian Underground,True,0.13043478260869565,0.8,0.6,audio,MERT,pooled_preview
+ASI-026,Asian Underground,True,0.13043478260869565,0.8,0.6,audio,MERT,pooled_preview
+ASI-014,Asian Underground,False,0.13664596273291926,0.0,0.0,audio,MERT,pooled_preview
+ASI-002,Asian Underground,True,0.13043478260869565,0.6,0.3,audio,MERT,pooled_preview
+ASI-003,Asian Underground,False,0.13664596273291926,0.0,0.0,audio,MERT,pooled_preview
+ASI-012,Asian Underground,False,0.13664596273291926,0.0,0.0,audio,MERT,pooled_preview
+ASI-022,Asian Underground,False,0.13664596273291926,0.0,0.0,audio,MERT,pooled_preview
+ASI-018,Asian Underground,False,0.13664596273291926,0.0,0.0,audio,MERT,pooled_preview
+ASI-021,Asian Underground,True,0.13043478260869565,0.4,0.3,audio,MERT,pooled_preview
+ASI-006,Asian Underground,True,0.13043478260869565,0.8,0.6,audio,MERT,pooled_preview
+ASI-004,Asian Underground,True,0.13043478260869565,0.8,0.7,audio,MERT,pooled_preview
+ASI-009,Asian Underground,True,0.13043478260869565,0.8,0.4,audio,MERT,pooled_preview
+ASI-016,Asian Underground,True,0.13043478260869565,0.6,0.4,audio,MERT,pooled_preview
+ASI-013,Asian Underground,True,0.13043478260869565,0.8,0.5,audio,MERT,pooled_preview
+ASI-030,Asian Underground,False,0.13664596273291926,0.0,0.0,audio,MERT,pooled_preview
+ASI-029,Asian Underground,True,0.13043478260869565,1.0,0.6,audio,MERT,pooled_preview
+ASI-020,Asian Underground,False,0.13664596273291926,0.0,0.0,audio,MERT,pooled_preview
+ASI-024,Asian Underground,True,0.13043478260869565,0.6,0.4,audio,MERT,pooled_preview
+ASI-027,Asian Underground,False,0.13664596273291926,0.0,0.0,audio,MERT,pooled_preview
+ASI-023,Asian Underground,True,0.13043478260869565,0.4,0.4,audio,MERT,pooled_preview
+ASI-005,Asian Underground,True,0.13043478260869565,0.0,0.0,audio,MERT,pooled_preview
+ASI-015,Asian Underground,True,0.13043478260869565,0.0,0.0,audio,MERT,pooled_preview
+ASI-019,Asian Underground,True,0.13043478260869565,0.0,0.0,audio,MERT,pooled_preview
+ASI-011,Asian Underground,True,0.13043478260869565,0.2,0.3,audio,MERT,pooled_preview
+ASI-025,Asian Underground,True,0.13043478260869565,0.0,0.0,audio,MERT,pooled_preview
+ASI-010,Asian Underground,True,0.13043478260869565,0.6,0.4,audio,MERT,pooled_preview
+ASI-007,Asian Underground,True,0.13043478260869565,1.0,0.6,audio,MERT,pooled_preview
+ASI-001,Asian Underground,True,0.13043478260869565,0.6,0.7,audio,MERT,pooled_preview
+ASI-017,Asian Underground,True,0.13043478260869565,0.4,0.2,audio,MERT,pooled_preview
+ASI-008,Asian Underground,True,0.13043478260869565,0.0,0.0,audio,MERT,pooled_preview

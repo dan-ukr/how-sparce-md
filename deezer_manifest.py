@@ -1,18 +1,4 @@
-"""Track manifest for the Deezer audio-embedding run (input CSV of embed_tracks.py).
-
-One row per stage-2 corpus track (all 1750, so coverage per case can be reported):
-  track_id         T + 0-based row number in capstone_corpus_stage2_tracks.csv (the join key)
-  isrc             Deezer's ISRC for the matched track; else the first ISRC of the MB recording
-  deezer_track_id  stage-2 match, else the deezer_retry.csv match (blank if not on Deezer)
-  artist, title, case   as in the corpus
-  artist_id        own ID per (case, artist): <case prefix>-<nnn>, artists sorted by name
-  deezer_artist_id the track's Deezer contributor that is the corpus artist; else the artist's
-                   Deezer page from enrichment; blank if neither
-  album            Deezer album title; else the iTunes collection name
-  deezer_match     stage2 | level from deezer_retry.csv (same recording / other version / ...)
-  isrc_source      deezer | musicbrainz
-Writes deezer_tracks_manifest.csv.
-"""
+"""Track manifest for the Deezer audio-embedding run (input CSV of embed_tracks.py)."""
 import sys
 from pathlib import Path
 

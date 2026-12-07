@@ -1,0 +1,2 @@
+rule,n_indicators_meeting,verdict,run_date,input_hash
+"H1: >=2 of 5 indicators with positive within-case slope, 95% CI > 0 (popularity-controlled)",3,failure depends on density,2026-11-30,4c3e6d278c81

@@ -1,14 +1,4 @@
-"""Stage-2 corpus: all tracks of gold-A artists, balanced across cases.
-
-Pool per gold-A artist: stage-1 tracks (always kept) + Deezer top tracks with a preview + iTunes
-tracks (for artists not on Deezer; the iTunes artist is accepted only if it shares >=1 title with
-the artist's known tracks). Added tracks must fall inside the scene period (PERIOD); versions and
-remixes of one title are collapsed. Each case is filled round-robin over its artists (stage-1 tracks
-first, then Deezer popularity order) up to one common target, so cases are equal in size and no
-single artist dominates. Every selected track is then checked for an iTunes preview.
-
-Output: capstone_corpus_stage2.xlsx, capstone_corpus_stage2_tracks.csv (the Tracks sheet)
-"""
+"""Stage-2 corpus: all tracks of gold-A artists, balanced across cases."""
 import re, sys
 from collections import deque
 from pathlib import Path
@@ -21,7 +11,6 @@ from enrich import Http, OUT, NAME_OK, TITLE_OK, norm, sim, itunes_track, log  #
 
 HERE = Path(__file__).parent
 ENR = sorted(OUT.glob("enriched_20*.xlsx"))[-1]
-# scene periods for ADDED tracks (release year); stage-1 tracks are source-grounded and kept as is
 PERIOD = {"Kyiv": (2013, 2026), "Amapiano": (2012, 2026), "Neoperreo": (2014, 2026),
           "Mahraganat": (2005, 2026), "Asian": (1993, 2003)}
 PA = "primary_artist (heuristic)"
@@ -39,8 +28,7 @@ def year_of(s):
 
 
 def mb_years(h, mbid):
-    """Original release years from MB: by recording title, and by release-group (album) title.
-    Deezer dates albums by their digital (re)release, so remasters of 1990s records read as 2010s."""
+    """Original release years from MB: by recording title, and by release-group (album) title."""
     rec, rg = {}, {}
     if not isinstance(mbid, str):
         return rec, rg
@@ -60,8 +48,6 @@ def mb_years(h, mbid):
     return rec, rg
 
 
-# artist is "representative" (gets tracks beyond stage 1) if >=3 keys, artist-level evidence
-# (press / film / event / scene line-up or collective), or their own Wikipedia article names the scene
 STRICT = {"Kyiv": r"cxema|схема|kyiv techno|kiev techno|kyiv rave|kiev rave", "Amapiano": r"amapiano",
           "Neoperreo": r"neo[- ]?perreo", "Mahraganat": r"mahragan|electro[- ]?c?h?aa?bi|electro[- ]?sha+bi|مهرجان",
           "Asian": r"asian underground|asian massive"}
@@ -81,9 +67,9 @@ def representative(h, a):
         if not m:
             continue
         lang, title = m.group(1), unquote(m.group(2)).replace("_", " ")
-        if title in GENRE_PAGES:  # listed in the scene's own article
+        if title in GENRE_PAGES:
             return True
-        if "(mentions artist)" in ev:  # a mention on some other artist's page is not enough
+        if "(mentions artist)" in ev:
             continue
         res = h.get(f"https://{lang}.wikipedia.org/w/api.php", {"action": "query", "prop": "extracts",
                     "explaintext": 1, "titles": title, "format": "json", "redirects": 1})
@@ -94,9 +80,7 @@ def representative(h, a):
 
 
 def itunes_pool(h, names, known_titles, mb_titles):
-    """iTunes songs of the artist. iTunes merges same-name artists into one page, so for MB-matched
-    artists a song must match one of their MB recording titles; otherwise the iTunes artist must
-    share >=2 titles with the artist's known tracks."""
+    """iTunes songs of the artist. iTunes merges same-name artists into one page, so for MB-matched"""
     by_artist = {}
     for name in dict.fromkeys(n for n in names if isinstance(n, str)):
         res = h.get("https://itunes.apple.com/search",
@@ -104,7 +88,7 @@ def itunes_pool(h, names, known_titles, mb_titles):
         for t in (res or {}).get("results", []):
             if sim(name, t.get("artistName", "")) >= NAME_OK:
                 by_artist.setdefault(t["artistId"], {})[t["trackId"]] = t
-    every = [s for songs in by_artist.values() for s in songs.values()]  # for title-matched preview lookup only
+    every = [s for songs in by_artist.values() for s in songs.values()]
     if mb_titles:
         return every, [s for s in every if norm(s.get("trackName", "")) in mb_titles]
     vetted = []
@@ -119,13 +103,11 @@ def main():
     gold = pd.read_csv(OUT / "goldA_evidence.csv")
     A = pd.read_excel(ENR, sheet_name="Artists")
     T = pd.read_excel(ENR, sheet_name="Tracks")
-    # one row per canonical artist (review.py merges spellings / remix credits); IDs and density
-    # columns come from the variant that has an MB match, else the first variant
     rows = []
     for g in gold.itertuples(index=False):
         vs = A[(A.case == g.case) & A.artist.isin(g.variants.split(" | "))]
         base = vs.sort_values("mb_artist", na_position="last").iloc[0].to_dict()
-        for c in ("dz_artist", "dz_name", "dz_fans", "mb_name"):  # fill from any variant
+        for c in ("dz_artist", "dz_name", "dz_fans", "mb_name"):
             if pd.isna(base.get(c)) and vs[c].notna().any():
                 base[c] = vs[c].dropna().iloc[0]
         base.update(g._asdict())
@@ -134,7 +116,7 @@ def main():
     G = A[A.goldA].reset_index(drop=True)
     log("gold-A artists:", G.groupby("case").size().to_dict())
 
-    pools, reps = {}, {}  # (case, artist) -> list of track dicts in priority order / representative flag
+    pools, reps = {}, {}
     for n, a in enumerate(G.itertuples(index=False), 1):
         p = cprefix(a.case)
         lo, hi = PERIOD[p]
@@ -167,20 +149,18 @@ def main():
                                   in_period=y is not None and lo <= y <= hi))
         known = [i["track"] for i in items]
         itp, vetted = itunes_pool(h, [a.artist, a.mb_name, a.dz_name], known, set(rec_y))
-        if rep:  # iTunes songs after Deezer ones (lower priority); dedup below drops titles already in
+        if rep:
             for t in vetted:
                 y = rec_y.get(norm(t["trackName"])) or year_of(t.get("releaseDate") or "")
                 items.append(dict(case=a.case, artist=a.artist, track=t["trackName"], origin="itunes_artist", year=y,
                                   itunes_id=t["trackId"], itunes_preview="Y" if t.get("previewUrl") else "N",
                                   in_period=y is not None and lo <= y <= hi))
-        # dedupe versions; keep stage-1 rows and in-period additions
         seen, kept = set(), []
         for i in items:
             k = norm(i["track"])
             if k in seen or (not i["origin"].startswith("stage1") and not i["in_period"]):
                 continue
             seen.add(k)
-            # iTunes preview check against the artist's iTunes songs
             if pd.isna(i.get("itunes_id")):
                 m = next((t for t in itp if sim(i["track"], t.get("trackName", "")) >= TITLE_OK), None)
                 if m:
@@ -211,7 +191,6 @@ def main():
         rows += sel
     C = pd.DataFrame(rows)
 
-    # tracks without any preview yet: one direct iTunes search each
     for idx, r in C[(C.dz_preview != "Y") & C.itunes_id.isna()].iterrows():
         m = itunes_track(h, [r.artist], r.track)
         if m:
